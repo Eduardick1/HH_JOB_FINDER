@@ -1,0 +1,93 @@
+{
+  "title": "Senior Web Developer",
+  "company": "неизвестно",
+  "url": "https://hh.ru/vacancy/140138391",
+  "salary": "Какая оплата труда?",
+  "work_format": "Формат работы: на месте работодателя, Какой график работы?",
+  "location": "Где располагается место работы?, Ташкент, Мирзо-Улугбекский район, улица Шахрисабз, 30, Ташкент, Мирзо-Улугбекский район, улица Шахрисабз, 30, Показать на большой карте, Показать на большой карте",
+  "country": "неизвестно",
+  "text": "Senior Web Developer\n\nSalary: Какая оплата труда?\n\nWork format: Формат работы: на месте работодателя, Какой график работы?\n\nLocation: Где располагается место работы?, Ташкент, Мирзо-Улугбекский район, улица Шахрисабз, 30, Ташкент, Мирзо-Улугбекский район, улица Шахрисабз, 30, Показать на большой карте, Показать на большой карте\n\nKey Responsibilities:\n\nDevelop and maintain web applications using React, Next.js, and TypeScript;\n\nDesign and improve frontend application architecture;\n\nIntegrate frontend applications with backend services through RESTful APIs;\n\nOptimize web application performance, reliability, and scalability;\n\nDevelop responsive, adaptive, and cross-browser user interfaces;\n\nEnsure high code quality, test coverage, and adherence to software development best practices;\n\nParticipate in architectural and technical decision-making;\n\nEnsure compliance with web security best practices;\n\nContribute to product development by proposing effective technical solutions aligned with business objectives.\n\nRequirements:\n\nStrong proficiency in JavaScript (ES6+) and TypeScript;\n\nSolid hands-on experience with React and Next.js;\n\nDeep understanding of asynchronous programming (promises, async/await, event loop);\n\nUnderstanding of functional and reactive programming (streams, observables);\n\nExperience with state management tools (Redux, MobX);\n\nUnderstanding of Server-Side Rendering (SSR) and Static Site Generation (SSG);\n\nExperience with SCSS, Tailwind CSS, and CSS-in-JS (Styled Components);\n\nStrong understanding of performance optimization, debouncing, and memory management;\n\nExperience with web performance optimization tools and techniques (Lighthouse, Web Vitals, lazy loading);\n\nKnowledge of accessibility and SEO best practices;\n\nExperience with responsive design, mobile-first development, and cross-browser compatibility;\n\nExperience with modular frontend architecture and design systems;\n\nExperience integrating RESTful APIs;\n\nExperience with unit testing frameworks (Jest, Mocha, Jasmine);\n\nExperience with GitLab and build tools (Webpack, Vite, Babel);\n\nExperience with Firebase and MongoDB;\n\nUnderstanding of authentication and authorization mechanisms (OAuth 2.0, JWT);\n\nKnowledge of web security principles (CSRF, XSS, CORS, HTTPS, TLS);\n\nStrong debugging, troubleshooting, and error-handling skills.\n\nWould be an advantage:\n\nExperience with microfrontend architecture;\n\nBasic knowledge of Node.js, Backend for Frontend (BFF), and Next.js API Routes;\n\nExperience with CI/CD pipelines (GitHub Actions, GitLab CI/CD);\n\nExperience with Docker.",
+  "warnings": [],
+  "links": [],
+  "text_extraction": {
+    "version": 1,
+    "method": "main"
+  },
+  "applicant_locations": [],
+  "id": "hh_140138391",
+  "archived": false,
+  "score": 58.75,
+  "score_breakdown": {
+    "role": 25,
+    "skills": 33.75,
+    "work_format": 0,
+    "whitelist": 0
+  },
+  "threshold": 25,
+  "role": {
+    "id": "web",
+    "name": "Веб-разработчик",
+    "tier": "related",
+    "alias": "web developer",
+    "source": "title"
+  },
+  "matched_skills": [
+    {
+      "id": "layout",
+      "weight": 6,
+      "aliases": [
+        "CSS",
+        "SCSS"
+      ]
+    },
+    {
+      "id": "javascript",
+      "weight": 5,
+      "aliases": [
+        "JavaScript",
+        "JS"
+      ]
+    },
+    {
+      "id": "typescript",
+      "weight": 4,
+      "aliases": [
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "node",
+      "weight": 3,
+      "aliases": [
+        "Node.js"
+      ]
+    },
+    {
+      "id": "api",
+      "weight": 3,
+      "aliases": [
+        "API"
+      ]
+    }
+  ],
+  "unconfirmed_skills": [],
+  "skill_weights": {
+    "matched": 21,
+    "total": 28
+  },
+  "whitelist_matches": [],
+  "blacklist_matches": [],
+  "work_policy": {
+    "compatible": null,
+    "reason": "Неизвестно, совместим ли формат работы; проверьте страну и обязательность присутствия.",
+    "evidence": []
+  },
+  "decision": "проверить",
+  "reasons": [
+    "Неизвестно, совместим ли формат работы; проверьте страну и обязательность присутствия."
+  ],
+  "profile_todos": [],
+  "must_include": [],
+  "schema_version": 2,
+  "source_count": 1
+}
