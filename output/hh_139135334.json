@@ -1,0 +1,78 @@
+{
+  "schema_version": 2,
+  "id": "hh_139135334",
+  "first_seen": "2026-12-08",
+  "title": "Frontend Developer",
+  "company": "STARTRIBE LTD. Разработка",
+  "url": "https://hh.ru/vacancy/139135334",
+  "salary": "Уровень дохода не указан",
+  "work_format": "удалённо",
+  "location": "неизвестно",
+  "country": "неизвестно",
+  "text": "# Frontend Developer\n\nКомпания: STARTRIBE LTD. Разработка\nСсылка: https://hh.ru/vacancy/139135334\nЗарплата: Уровень дохода не указан\nФормат: удалённо\n\nМеждународная компания, которая разрабатывает надёжные и актуальные IT-решения для b2c и b2b сегмента в индустрии iGaming находится в поисках Frontend разработчика (Vue).\n\nЗадачи:\n\nРазрабатывать SPA/SSR-приложения на Nuxt 3+, Vue 3, TypeScript и Composition API, создавая удобные и производительные(Performance, Web Vitals) решения\nРазрабатывать и поддерживать верстку интерфейсов с использованием SCSS, дизайн-системы и строгих правил БЭМ\nРазрабатывать и поддерживать Ui-kit и Storybook\nУчаствовать в Code Review\nУчаствовать в улучшении фронтенд-архитектуры и стандартов\nТребования:\n\nУверенный опыт разработки на Vue 3/Nuxt(SSR, SPA) 3+, TypeScript, Composition API\n\nПонимание работы функций, миксин в SCSS, соблюдение внутренних соглашений по структуре стилей\n\nСледование методологии БЭМ\n\nПрактический опыт работы с Flexbox и CSS Grid\n\nОпыт создания адаптивных интерфейсов с поддержкой мобильных устройств\n\nОпыт оптимизации производительности веб-приложений: работа с Core Web Vitals, анализ и устранение узких мест, оптимизация загрузки ресурсов (изображения, шрифты, скрипты), понимание метрик LCP, FID/INP, CLS\n\nУверенная работа с Git и системами контроля версий\n\nУсловия:\n\nУдаленный формат работы 5/2 с гибким началом рабочего дня с 8:00 до 10:00\n\nОтпуск - 21 рабочий день\n\n4 day off в году\n\nГодовой бонус по результатам работы\n\nЧастичная компенсация занятий английским языком (SkyEng)\n\nВнешнее и внутреннее профессиональное обучение\n\nРеферальная программа",
+  "warnings": [],
+  "links": [],
+  "text_extraction": {
+    "version": 1,
+    "method": "plain_text"
+  },
+  "applicant_locations": [],
+  "source_count": 1,
+  "must_include": [],
+  "score": 73.28,
+  "score_breakdown": {
+    "role": 35,
+    "skills": 23.28,
+    "work_format": 15,
+    "whitelist": 0
+  },
+  "threshold": 30,
+  "role": {
+    "id": "frontend",
+    "name": "Frontend-разработчик",
+    "tier": "primary",
+    "alias": "frontend developer",
+    "source": "title"
+  },
+  "matched_skills": [
+    {
+      "id": "layout",
+      "weight": 6,
+      "aliases": ["CSS", "SCSS"]
+    },
+    {
+      "id": "typescript",
+      "weight": 4,
+      "aliases": ["TypeScript"]
+    },
+    {
+      "id": "vue",
+      "weight": 3,
+      "aliases": ["Vue"]
+    },
+    {
+      "id": "git",
+      "weight": 2,
+      "aliases": ["Git"]
+    }
+  ],
+  "unconfirmed_skills": [],
+  "skill_weights": {
+    "matched": 15,
+    "total": 29
+  },
+  "whitelist_matches": [],
+  "blacklist_matches": [],
+  "work_policy": {
+    "compatible": true,
+    "reason": "Удалённый формат доступен.",
+    "evidence": [
+      "удалённо",
+      "Формат: удалённо",
+      "Удаленный формат работы 5/2 с гибким началом рабочего дня с 8:00 до 10:00"
+    ]
+  },
+  "decision": "подходит",
+  "reasons": ["Оценка 73.28 достигает порога 30; формат совместим."],
+  "profile_todos": []
+}

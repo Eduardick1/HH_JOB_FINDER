@@ -1,0 +1,79 @@
+{
+  "schema_version": 2,
+  "id": "hh_140125988",
+  "first_seen": "2026-12-08",
+  "title": "Senior Frontend Developer (Next. js + React)",
+  "company": "ТОО ЧК TECH LAB LTD.",
+  "url": "https://hh.ru/vacancy/140125988",
+  "salary": "неизвестно",
+  "work_format": "удалённо",
+  "location": "неизвестно",
+  "country": "неизвестно",
+  "text": "# Senior Frontend Developer (Next. js + React)\n\nКомпания: ТОО ЧК TECH LAB LTD.\nСсылка: https://hh.ru/vacancy/140125988\nЗарплата: не указана\nФормат: удалённо\n\nОбязанности:\n\nРазрабатывать веб-интерфейсы нового BNPL-приложения на React, TypeScript и Next.js - от первых прототипов до релиза и дальнейшего развития.\n\nПереводить макеты дизайнеров в адаптивные, быстрые и удобные интерфейсы.\n\nИнтегрировать фронтенд с backend API и платёжными сервисами BNPL: формы заявок, оформление рассрочки, личный кабинет.\n\nПроектировать архитектуру фронтенда нового приложения: компоненты, управление состоянием, маршрутизацию, сборку на Vite.\n\nПокрывать код тестами (unit, интеграционные, e2e) и участвовать в code review.\n\nИспользовать ИИ-агентов (Claude Code, Cursor, Copilot и др.) в ежедневной разработке, ревью и тестировании.\n\nСледить за производительностью, ошибками в проде (Sentry) и безопасностью клиентской части.\n\nТребования:\n\nКоммерческий опыт фронтенд-разработки от 5 лет.\n\nУверенное знание React и TypeScript.\n\nОпыт работы с Next.js (SSR/SSG, App Router) и сборкой на Vite.\n\nПрактический опыт разработки с ИИ-агентами (Claude Code, Cursor, Copilot или аналоги).\n\nОпыт интеграции с REST/GraphQL API, работа со сложными формами и валидацией.\n\nОпыт тестирования фронтенда (Vitest/Jest, Testing Library, Playwright/Cypress) и работы в Git с code review.\n\nБудет плюсом:\n\nОпыт в финтехе: платежи, кредитные продукты, BNPL.\nОпыт запуска продукта с нуля.\nЗнание основ веб-безопасности и доступности (WCAG).\nОпыт с дизайн-системами и Storybook.\nСамостоятельность, умение договариваться с дизайном, бэкендом и продуктом.\n\nМы предлагаем:\n\nУдаленную работу.\n\nПрофессиональную команду, которой мы гордимся.\n\nАдекватность руководства и демократичность процесса разработки.\n\nВозможность влиять на проект и вносить свои предложения.\n\nГибкий рабочий график для оптимального баланса между работой и личной жизнью.",
+  "warnings": [],
+  "links": [],
+  "text_extraction": {
+    "version": 1,
+    "method": "plain_text"
+  },
+  "applicant_locations": [],
+  "source_count": 1,
+  "must_include": [],
+  "score": 76.38,
+  "score_breakdown": {
+    "role": 35,
+    "skills": 26.38,
+    "work_format": 15,
+    "whitelist": 0
+  },
+  "threshold": 30,
+  "role": {
+    "id": "frontend",
+    "name": "Frontend-разработчик",
+    "tier": "primary",
+    "alias": "frontend developer",
+    "source": "title"
+  },
+  "matched_skills": [
+    {
+      "id": "javascript",
+      "weight": 5,
+      "aliases": ["JS"]
+    },
+    {
+      "id": "typescript",
+      "weight": 4,
+      "aliases": ["TypeScript"]
+    },
+    {
+      "id": "react",
+      "weight": 4,
+      "aliases": ["React"]
+    },
+    {
+      "id": "git",
+      "weight": 2,
+      "aliases": ["Git"]
+    },
+    {
+      "id": "testing",
+      "weight": 2,
+      "aliases": ["testing"]
+    }
+  ],
+  "unconfirmed_skills": [],
+  "skill_weights": {
+    "matched": 17,
+    "total": 29
+  },
+  "whitelist_matches": [],
+  "blacklist_matches": [],
+  "work_policy": {
+    "compatible": true,
+    "reason": "Удалённый формат доступен.",
+    "evidence": ["удалённо", "Формат: удалённо", "Удаленную работу."]
+  },
+  "decision": "подходит",
+  "reasons": ["Оценка 76.38 достигает порога 30; формат совместим."],
+  "profile_todos": []
+}

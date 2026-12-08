@@ -1,0 +1,51 @@
+{
+  "schema_version": 2,
+  "id": "hh_139520955",
+  "first_seen": "2026-12-08",
+  "title": "Account Manager (Websites)",
+  "company": "Exely (ИП ООО HOTEL SALES WIZARD)",
+  "url": "https://hh.ru/vacancy/139520955",
+  "salary": "неизвестно",
+  "work_format": "удалённо, GMT+1–GMT+5",
+  "location": "неизвестно",
+  "country": "неизвестно",
+  "text": "# Account Manager (Websites)\n\nКомпания: Exely (ИП ООО HOTEL SALES WIZARD)\nСсылка: https://hh.ru/vacancy/139520955\nЗарплата: не указана\nФормат: удалённо, GMT+1–GMT+5\n\nExely is a global IT company specialising in online solutions and websites for hotel industry. We help hoteliers increase their direct sales and automate operations. With a client base of over 5000 properties from 56 countries, ranging from small hotels to large resorts, we are committed to delivering exceptional customer service and support. Our distributed team works from 20 countries in APAC and EMEA regions and speaks 35+ languages providing an exceptional possibility to share global exchange experience.\n\nRole in a nutshell\n\nWe are looking for a hands-on Website Maintenance Project Manager to coordinate website support and development projects.\n\nYou will work closely with developers, designers, SEO specialists, and QA engineers, manage communication with clients, and ensure that tasks are completed on time and meet the expected quality standards.\n\nThis role requires both strong coordination skills and a willingness to handle smaller website content updates independently through a CMS.\n\nWe consider candidates from any location with time zone GMT +1, +2, +3, +4, +5 fluent English and Russian.\n\nResponsibilities:\n\nManage website maintenance and development tasks from initial request to final delivery.\nGather and clarify requirements from clients and internal stakeholders.\nPrepare clear and well-structured tasks for developers, designers, SEO specialists, and QA engineers.\nDefine the issue, expected outcome, requirements, and acceptance criteria for each task.\nCoordinate the development of new website functionality, pages, sections, forms, and landing pages.\nPrioritize tasks, monitor deadlines, and keep stakeholders informed about progress.\nReview completed work and perform basic functional and visual website testing.\nIdentify and investigate website issues before escalating them to technical specialists.\nMaintain clear and professional business correspondence with clients in Russian and English.\nManage projects and tasks in Jira and other internal systems.\nHandle smaller website updates independently through a CMS, including editing pages, content blocks, menus, metadata, images, and other website elements.\nPrepare reports and maintain relevant project documentation.\n\nRequirements:\n\nExperience as a Project Manager, Account Project Manager, Website Manager, or in a similar role within digital, web development, or a related field.\nA solid understanding of web development fundamentals, including how websites, pages, forms, integrations, domains, redirects, and responsive layouts work.\nExperience working with CMS platforms. Knowledge of 1C-Bitrix or WordPress is preferred; alternatively, you should be comfortable learning new CMS platforms quickly.\nAbility to prepare clear, structured, and technically understandable tasks for cross-functional teams.\nAbility to review completed work and perform basic functional and visual website testing.\nExperience working with Jira or a similar task management system.\nAbility to manage multiple tasks and projects simultaneously, set priorities, and meet deadlines.\nStrong attention to detail and the ability to investigate issues independently.\nStrong written and verbal communication skills.\nFluency in both Russian and English, including the ability to communicate confidently with clients and colleagues in writing and during meetings.\nWillingness to take a hands-on approach rather than work solely as a coordinator.\n\nWhat we offer\n\nRemote job;\nCompetitive salary based on your experience;\nBonus part after probation period (3 months) based on KPIs;\nPrioritising employee wellbeing and providing the necessary facilities for their comfort (medical insurance after probation end, corporate equipment, dedicated onboarding manager);\nClear business objectives, opportunities for growth within the company;\nScheduling: from Monday to Friday, form 9 AM till 6 PM (GMT+2,+3 or+4).\nThe start-up environment is fast-paced and constantly growing, with full support from our established international team.\n\nHiring Process:\nApplication Review (please fill in the application form carefully) --> HR Screen --> Test Task --> Professional Interview",
+  "warnings": [],
+  "links": [],
+  "text_extraction": {
+    "version": 1,
+    "method": "plain_text"
+  },
+  "applicant_locations": [],
+  "source_count": 1,
+  "must_include": [],
+  "score": 15,
+  "score_breakdown": {
+    "role": 0,
+    "skills": 0,
+    "work_format": 15,
+    "whitelist": 0
+  },
+  "threshold": 30,
+  "role": "неизвестно",
+  "matched_skills": [],
+  "unconfirmed_skills": [],
+  "skill_weights": {
+    "matched": 0,
+    "total": 0
+  },
+  "whitelist_matches": [],
+  "blacklist_matches": [],
+  "work_policy": {
+    "compatible": true,
+    "reason": "Удалённый формат доступен.",
+    "evidence": [
+      "удалённо, GMT+1–GMT+5",
+      "Формат: удалённо, GMT+1–GMT+5",
+      "Remote job;"
+    ]
+  },
+  "decision": "проверить",
+  "reasons": ["Не удалось надёжно определить роль по названию."],
+  "profile_todos": []
+}

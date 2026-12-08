@@ -1,0 +1,64 @@
+{
+  "schema_version": 2,
+  "id": "hh_140114608",
+  "first_seen": "2026-12-08",
+  "title": "Intern Front-end Developer",
+  "company": "Itransition",
+  "url": "https://hh.ru/vacancy/140114608",
+  "salary": "неизвестно",
+  "work_format": "Удалённо",
+  "location": "Ташкент",
+  "country": "неизвестно",
+  "text": "Должность: Intern Front-end Developer\nКомпания: Itransition\nСсылка: https://hh.ru/vacancy/140114608\nЗарплата: Не указана\nФормат работы: Удалённо\nГород: Ташкент\n\ntransition invites you to join our free internship for commercial software development.\nApplicants will have to pass an entrance test. Please apply with a resume and after we consider your application, we will get back to you with more details.\n\nInternship outline:\nAttending lectures and seminars\nPerforming software development tasks\nIndependent study of training materials\nTeam work\nImplementing a project on fully-functional web application development\n\nWhat we expect from you:\nBasic knowledge in programming (JavaScript)\nUnderstanding of principles of web-development\nUnderstanding of basics of version control systems (Git, Subversion)\nCommand of English, at least enough to understand technical texts\nA drive to learn\n\nWhat we offer:\n2-month internship with the possibility of further employment via a world leading software development company (according to Forrester, Deloitte and Zinnov Research).\nProjects for such clients as PayPal, Wargaming, Xerox, Philips, adidas and Toyota\nCompetitive compensation that depends on your qualification and skills\nCareer development system with clear skill qualifications\nFlexible working hours aligned to your schedule\nOptions to work remotely\nCorporate medical insurance covering services of private and public medical centers\nEnglish courses online\nCorporate parties and events for employees and their children\nInternal conferences, workshops and meetups for learning and experience sharing\nGym membership compensation, corporate sport competitions (cybersport included)\n5 days of paid sick leave per year with no obligation to submit a sick-leave certificate",
+  "warnings": [],
+  "links": [],
+  "text_extraction": {
+    "version": 1,
+    "method": "plain_text"
+  },
+  "applicant_locations": [],
+  "source_count": 1,
+  "must_include": [],
+  "score": 30.86,
+  "score_breakdown": {
+    "role": 35,
+    "skills": 10.86,
+    "work_format": 15,
+    "whitelist": 0
+  },
+  "threshold": 30,
+  "role": {
+    "id": "frontend",
+    "name": "Frontend-разработчик",
+    "tier": "primary",
+    "alias": "front-end developer",
+    "source": "title"
+  },
+  "matched_skills": [
+    {
+      "id": "javascript",
+      "weight": 5,
+      "aliases": ["JavaScript"]
+    },
+    {
+      "id": "git",
+      "weight": 2,
+      "aliases": ["Git"]
+    }
+  ],
+  "unconfirmed_skills": [],
+  "skill_weights": {
+    "matched": 7,
+    "total": 29
+  },
+  "whitelist_matches": [],
+  "blacklist_matches": [],
+  "work_policy": {
+    "compatible": true,
+    "reason": "Удалённый формат доступен.",
+    "evidence": ["Удалённо", "Формат работы: Удалённо"]
+  },
+  "decision": "подходит",
+  "reasons": ["Оценка 30.86 достигает порога 30; формат совместим."],
+  "profile_todos": []
+}

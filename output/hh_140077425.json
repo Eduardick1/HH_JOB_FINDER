@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "id": "hh_140077425",
+  "first_seen": "2026-12-08",
+  "title": "Web automation BAS Developer/ZennoPoster",
+  "company": "Stetska Consulting",
+  "url": "https://hh.ru/vacancy/140077425",
+  "salary": "1 200–2 500 USD на руки",
+  "work_format": "удалённо",
+  "location": "неизвестно",
+  "country": "неизвестно",
+  "text": "# Web automation BAS Developer/ZennoPoster\n\nКомпания: Stetska Consulting\nСсылка: https://hh.ru/vacancy/140077425\nЗарплата: 1 200–2 500 USD на руки\nФормат: удалённо\n\nОтсеяна вручную: позиция требует разработки обхода антифрод-защиты и проверок на автоматизацию. Отклик и ответы не готовились.",
+  "warnings": [],
+  "links": [],
+  "text_extraction": {
+    "version": 1,
+    "method": "plain_text"
+  },
+  "applicant_locations": [],
+  "source_count": 1,
+  "must_include": [],
+  "score": 15,
+  "score_breakdown": {
+    "role": 0,
+    "skills": 0,
+    "work_format": 15,
+    "whitelist": 0
+  },
+  "threshold": 30,
+  "role": "неизвестно",
+  "matched_skills": [],
+  "unconfirmed_skills": [],
+  "skill_weights": {
+    "matched": 0,
+    "total": 0
+  },
+  "whitelist_matches": [],
+  "blacklist_matches": [],
+  "work_policy": {
+    "compatible": true,
+    "reason": "Удалённый формат доступен.",
+    "evidence": ["удалённо", "Формат: удалённо"]
+  },
+  "decision": "проверить",
+  "reasons": ["Не удалось надёжно определить роль по названию."],
+  "profile_todos": []
+}

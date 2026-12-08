@@ -1,5 +1,5 @@
 version: 1
-threshold: 60
+threshold: 30
 score:
   role_primary: 35
   role_related: 25
@@ -17,7 +17,20 @@ score:
 skills:
   layout:
     weight: 6
-    aliases: [вёрстка, верстальщик, HTML, HTML5, CSS, CSS3, HTML/CSS, layout, SCSS, Sass, pixel-perfect]
+    aliases:
+      [
+        вёрстка,
+        верстальщик,
+        HTML,
+        HTML5,
+        CSS,
+        CSS3,
+        HTML/CSS,
+        layout,
+        SCSS,
+        Sass,
+        pixel-perfect,
+      ]
   javascript:
     weight: 5
     aliases: [JavaScript, JS, джаваскрипт, ECMAScript]
@@ -47,7 +60,8 @@ skills:
     aliases: [n8n]
   apps_script:
     weight: 5
-    aliases: [Google Apps Script, Apps Script, AppScript, AppsScript, GAS, гугл скрипт]
+    aliases:
+      [Google Apps Script, Apps Script, AppScript, AppsScript, GAS, гугл скрипт]
   wordpress:
     weight: 6
     aliases: [WordPress, WP, вордпресс]
@@ -92,13 +106,39 @@ skills:
     aliases: [Git, GitHub, GitLab]
   support:
     weight: 3
-    aliases: [техподдержка, техническая поддержка, поддержка пользователей, technical support, support, bug fixing, исправление ошибок]
+    aliases:
+      [
+        техподдержка,
+        техническая поддержка,
+        поддержка пользователей,
+        technical support,
+        support,
+        bug fixing,
+        исправление ошибок,
+      ]
   tickets:
     weight: 2
-    aliases: [тикеты, тикет-система, ticket, tickets, ticketing, таск-трекер, task tracker]
+    aliases:
+      [
+        тикеты,
+        тикет-система,
+        ticket,
+        tickets,
+        ticketing,
+        таск-трекер,
+        task tracker,
+      ]
   testing:
     weight: 2
-    aliases: [тестирование, testing, manual testing, regression, cross-browser, кроссбраузерность]
+    aliases:
+      [
+        тестирование,
+        testing,
+        manual testing,
+        regression,
+        cross-browser,
+        кроссбраузерность,
+      ]
 
 # При пересечении выбирается самое длинное совпадение в названии.
 # При неизвестном названии роль ищется в тексте и помечается для проверки.
@@ -107,114 +147,243 @@ roles:
   - id: frontend
     name: Frontend-разработчик
     tier: primary
-    aliases: [frontend-разработчик, frontend developer, front-end developer, фронтенд-разработчик, фронтенд, frontend, front-end, React developer, разработчик React, Vue developer, Angular developer]
+    aliases:
+      [
+        frontend-разработчик,
+        frontend developer,
+        front-end developer,
+        фронтенд-разработчик,
+        фронтенд,
+        frontend,
+        front-end,
+        React developer,
+        разработчик React,
+        Vue developer,
+        Angular developer,
+      ]
     skills: [layout, javascript, typescript, react, vue, angular, git, testing]
-    queries: ['frontend разработчик', 'React TypeScript', 'Vue Angular frontend']
+    queries:
+      ["frontend разработчик", "React TypeScript", "Vue Angular frontend"]
   - id: layout
     name: Верстальщик / HTML-верстальщик
     tier: primary
-    aliases: [HTML-верстальщик, HTML верстальщик, верстальщик, верстальщица, HTML developer, HTML CSS developer, HTML coder, layout developer]
+    aliases:
+      [
+        HTML-верстальщик,
+        HTML верстальщик,
+        верстальщик,
+        верстальщица,
+        HTML developer,
+        HTML CSS developer,
+        HTML coder,
+        layout developer,
+      ]
     skills: [layout, javascript, figma, testing, git]
-    queries: ['верстальщик', 'HTML-верстальщик', 'HTML CSS SCSS']
+    queries: ["верстальщик", "HTML-верстальщик", "HTML CSS SCSS"]
   - id: python
     name: Python-разработчик — боты и парсеры
     tier: primary
-    aliases: [Python-разработчик, разработчик Python, Python developer, разработчик ботов, разработчик парсеров, Telegram bot developer]
+    aliases:
+      [
+        Python-разработчик,
+        разработчик Python,
+        Python developer,
+        разработчик ботов,
+        разработчик парсеров,
+        Telegram bot developer,
+      ]
     skills: [python, telegram, scraping, api, git]
-    queries: ['Python Telegram', 'Python парсинг', 'разработчик ботов']
+    queries: ["Python Telegram", "Python парсинг", "разработчик ботов"]
   - id: automation
     name: Специалист по автоматизации
     tier: primary
-    aliases: [специалист по автоматизации, разработчик автоматизаций, automation developer, automation specialist, n8n developer, разработчик n8n, Apps Script developer, разработчик Apps Script]
+    aliases:
+      [
+        специалист по автоматизации,
+        разработчик автоматизаций,
+        automation developer,
+        automation specialist,
+        n8n developer,
+        разработчик n8n,
+        Apps Script developer,
+        разработчик Apps Script,
+      ]
     skills: [n8n, apps_script, javascript, python, api]
-    queries: ['автоматизация n8n', 'Google Apps Script', 'n8n интеграции']
+    queries: ["автоматизация n8n", "Google Apps Script", "n8n интеграции"]
   - id: wordpress
     name: WordPress-разработчик
     tier: primary
-    aliases: [WordPress-разработчик, разработчик WordPress, WordPress developer, WordPress]
+    aliases:
+      [
+        WordPress-разработчик,
+        разработчик WordPress,
+        WordPress developer,
+        WordPress,
+      ]
     skills: [wordpress, elementor, php, layout, javascript, cms]
-    queries: ['WordPress разработчик', 'WordPress Elementor']
+    queries: ["WordPress разработчик", "WordPress Elementor"]
   - id: shopify
     name: Shopify-разработчик
     tier: primary
-    aliases: [Shopify-разработчик, разработчик Shopify, Shopify developer, Shopify]
+    aliases:
+      [Shopify-разработчик, разработчик Shopify, Shopify developer, Shopify]
     skills: [shopify, liquid, layout, javascript, cms]
-    queries: ['Shopify developer', 'Shopify Liquid']
+    queries: ["Shopify developer", "Shopify Liquid"]
   - id: tilda
     name: Tilda-разработчик
     tier: primary
-    aliases: [Tilda-разработчик, разработчик Tilda, разработчик на Tilda, Tilda developer, Tilda]
+    aliases:
+      [
+        Tilda-разработчик,
+        разработчик Tilda,
+        разработчик на Tilda,
+        Tilda developer,
+        Tilda,
+      ]
     skills: [tilda, layout, javascript, figma, cms]
-    queries: ['Tilda разработчик', 'Тильда вёрстка']
+    queries: ["Tilda разработчик", "Тильда вёрстка"]
   - id: web
     name: Веб-разработчик
     tier: related
-    aliases: [веб-разработчик, web developer, web-разработчик, web programmer, разработчик сайтов]
+    aliases:
+      [
+        веб-разработчик,
+        web developer,
+        web-разработчик,
+        web programmer,
+        разработчик сайтов,
+      ]
     skills: [layout, javascript, typescript, node, php, cms, api]
-    queries: ['веб-разработчик', 'разработчик сайтов']
+    queries: ["веб-разработчик", "разработчик сайтов"]
   - id: site_technical
     name: Технический специалист сайта
     tier: related
-    aliases: [технический специалист сайта, технический специалист по сайтам, технический специалист, администратор сайта, website administrator, website specialist]
+    aliases:
+      [
+        технический специалист сайта,
+        технический специалист по сайтам,
+        технический специалист,
+        администратор сайта,
+        website administrator,
+        website specialist,
+      ]
     skills: [layout, javascript, cms, support, testing, tickets]
-    queries: ['технический специалист сайта', 'администратор сайта']
+    queries: ["технический специалист сайта", "администратор сайта"]
   - id: nocode
     name: No-code / low-code разработчик
     tier: related
-    aliases: [no-code разработчик, low-code разработчик, no-code developer, low-code developer, nocode, lowcode, no-code, low-code]
+    aliases:
+      [
+        no-code разработчик,
+        low-code разработчик,
+        no-code developer,
+        low-code developer,
+        nocode,
+        lowcode,
+        no-code,
+        low-code,
+      ]
     skills: [n8n, apps_script, tilda, webflow, wix, api, cms]
-    queries: ['no-code разработчик', 'low-code разработчик', 'nocode интеграции']
+    queries:
+      ["no-code разработчик", "low-code разработчик", "nocode интеграции"]
   - id: integrator
     name: Интегратор CRM и API
     tier: related
-    aliases: [интегратор CRM, CRM-интегратор, интегратор API, CRM integrator, API integrator, специалист по интеграциям, разработчик интеграций]
+    aliases:
+      [
+        интегратор CRM,
+        CRM-интегратор,
+        интегратор API,
+        CRM integrator,
+        API integrator,
+        специалист по интеграциям,
+        разработчик интеграций,
+      ]
     skills: [api, n8n, apps_script, python, javascript]
-    queries: ['интегратор CRM', 'интегратор API', 'специалист по интеграциям']
+    queries: ["интегратор CRM", "интегратор API", "специалист по интеграциям"]
   - id: site_support
     name: Специалист техподдержки сайтов
     tier: related
-    aliases: [специалист техподдержки сайтов, специалист технической поддержки, специалист поддержки сайтов, техническая поддержка сайтов, website support, technical support, поддержка сайтов]
+    aliases:
+      [
+        специалист техподдержки сайтов,
+        специалист технической поддержки,
+        специалист поддержки сайтов,
+        техническая поддержка сайтов,
+        website support,
+        technical support,
+        поддержка сайтов,
+      ]
     skills: [support, tickets, layout, javascript, cms, testing]
-    queries: ['техподдержка сайтов', 'техническая поддержка WordPress']
+    queries: ["техподдержка сайтов", "техническая поддержка WordPress"]
   - id: web_designer
     name: Веб-дизайнер
     tier: related
     aliases: [веб-дизайнер, web designer, web-дизайнер, дизайнер сайтов]
     skills: [figma, layout, cms]
-    profile_note: 'TODO: уточнить веб-дизайн сайтов; подтверждены дизайн/редизайн баннеров в Figma.'
-    queries: ['веб-дизайнер', 'web designer Figma']
+    profile_note: "TODO: уточнить веб-дизайн сайтов; подтверждены дизайн/редизайн баннеров в Figma."
+    queries: ["веб-дизайнер", "web designer Figma"]
   - id: landing_designer
     name: Дизайнер лендингов
     tier: related
-    aliases: [дизайнер лендингов, дизайнер лендинга, landing page designer, landing designer]
+    aliases:
+      [
+        дизайнер лендингов,
+        дизайнер лендинга,
+        landing page designer,
+        landing designer,
+      ]
     skills: [figma, layout, tilda]
-    profile_note: 'TODO: уточнить опыт дизайна лендингов и примеры в портфолио.'
-    queries: ['дизайнер лендингов', 'дизайнер лендингов Figma']
+    profile_note: "TODO: уточнить опыт дизайна лендингов и примеры в портфолио."
+    queries: ["дизайнер лендингов", "дизайнер лендингов Figma"]
   - id: designer_layout
     name: Дизайнер-верстальщик
     tier: related
     aliases: [дизайнер-верстальщик, designer developer, designer coder]
     skills: [figma, layout, javascript, tilda]
-    profile_note: 'Подтверждены вёрстка и дизайн баннеров; дизайн сайтов требует уточнения.'
-    queries: ['дизайнер-верстальщик', 'дизайнер HTML CSS']
+    profile_note: "Подтверждены вёрстка и дизайн баннеров; дизайн сайтов требует уточнения."
+    queries: ["дизайнер-верстальщик", "дизайнер HTML CSS"]
   - id: tilda_designer
     name: Дизайнер Tilda
     tier: related
-    aliases: [дизайнер Tilda, Tilda designer, дизайнер на Tilda, дизайнер Тильда, дизайнер на Тильде]
+    aliases:
+      [
+        дизайнер Tilda,
+        Tilda designer,
+        дизайнер на Tilda,
+        дизайнер Тильда,
+        дизайнер на Тильде,
+      ]
     skills: [tilda, figma, layout, cms]
-    profile_note: 'Подтверждена сборка лендингов на Tilda; авторский дизайн требует уточнения.'
-    queries: ['дизайнер Tilda', 'дизайнер на Тильде']
+    profile_note: "Подтверждена сборка лендингов на Tilda; авторский дизайн требует уточнения."
+    queries: ["дизайнер Tilda", "дизайнер на Тильде"]
   - id: webflow
     name: Разработчик / дизайнер Webflow
     tier: related
-    aliases: [Webflow developer, разработчик Webflow, Webflow-разработчик, дизайнер Webflow, Webflow designer, Webflow]
+    aliases:
+      [
+        Webflow developer,
+        разработчик Webflow,
+        Webflow-разработчик,
+        дизайнер Webflow,
+        Webflow designer,
+        Webflow,
+      ]
     skills: [webflow, cms, layout, javascript, figma]
-    profile_note: 'Подтверждены вёрстка, логика и CMS корпоративных сайтов; дизайн сайтов требует уточнения.'
-    queries: ['Webflow developer', 'Webflow дизайнер', 'Webflow CMS']
+    profile_note: "Подтверждены вёрстка, логика и CMS корпоративных сайтов; дизайн сайтов требует уточнения."
+    queries: ["Webflow developer", "Webflow дизайнер", "Webflow CMS"]
   - id: wix
     name: Разработчик / дизайнер Wix
     tier: related
-    aliases: [Wix developer, разработчик Wix, Wix-разработчик, дизайнер Wix, Wix designer, Wix]
+    aliases:
+      [
+        Wix developer,
+        разработчик Wix,
+        Wix-разработчик,
+        дизайнер Wix,
+        Wix designer,
+        Wix,
+      ]
     skills: [wix, cms, layout, javascript]
-    profile_note: 'Подтверждены вёрстка страниц и CMS; дизайн сайтов требует уточнения.'
-    queries: ['Wix developer', 'Wix дизайнер', 'Wix CMS']
+    profile_note: "Подтверждены вёрстка страниц и CMS; дизайн сайтов требует уточнения."
+    queries: ["Wix developer", "Wix дизайнер", "Wix CMS"]
