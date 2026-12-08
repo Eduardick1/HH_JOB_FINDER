@@ -45,7 +45,7 @@ def paths(data):
 
 def protected_path(name):
     parts = name.replace("\\", "/").casefold().split("/")
-    directories = {".git", "inbox", ".venv", "venv", "env", "__pycache__", ".cache", "tmp", "secrets", ".secrets", "credentials", ".credentials", "keys", ".keys", "tokens", ".ssh", ".aws", ".azure"}
+    directories = {".git", "inbox", ".local", ".venv", "venv", "env", "__pycache__", ".cache", "tmp", "secrets", ".secrets", "credentials", ".credentials", "keys", ".keys", "tokens", ".ssh", ".aws", ".azure"}
     patterns = (".env", ".env.*", "*.env", "*.env.*", "*.pem", "*.key", "*.p12", "*.pfx", "*.jks", "*.keystore", "*.kdbx", "id_rsa*", "id_dsa*", "id_ecdsa*", "id_ed25519*", ".netrc", "_netrc", ".npmrc", ".pypirc", "*cookie*", "storage_state*.json", "storage-state*.json", "browser_state*.json", "browser-state*.json", "credentials*.json", "credentials*.yaml", "credentials*.yml", "credentials*.txt", "api_key*", "apikey*", "token", "token.*", "tokens.*", "secret.*", "*token*.json", "*token*.txt", "*token*.yaml", "*token*.yml", "*secret*.json", "*secret*.txt", "*secret*.yaml", "*secret*.yml", "*password*.txt", "*password*.json", "*password*.yaml", "*password*.yml", "*.pyc", "*.pyo", "*.tmp")
     return bool(set(parts[:-1]) & directories) or any(fnmatch.fnmatchcase(parts[-1], pattern) for pattern in patterns)
 
@@ -95,7 +95,7 @@ def cloud_json_findings(data, name):
                  and isinstance(value.get("text"), str) and bool(value["text"].strip())
                  and isinstance(value.get("text_extraction"), dict)
                  and value["text_extraction"].get("version") == 1
-                 and value["text_extraction"].get("method") in {"plain_text", "json_ld", "jobposting_microdata", "article", "main"}
+                 and value["text_extraction"].get("method") in {"plain_text", "json_ld", "jobposting_microdata", "article", "main", "hh_api"}
                  and "source_files" not in value)
     except (UnicodeError, ValueError):
         valid = False

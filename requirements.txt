@@ -1,2 +1,4 @@
 PyYAML>=6.0.3,<7
 pypdf>=6,<7
+playwright>=1.56,<2
+jsonschema>=4.23,<5

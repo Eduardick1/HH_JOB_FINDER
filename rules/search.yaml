@@ -1,5 +1,5 @@
 version: 1
-threshold: 30
+threshold: 25
 score:
   role_primary: 35
   role_related: 25

@@ -1,24 +1,21 @@
 {
-  "schema_version": 2,
-  "id": "hh_139888739",
-  "first_seen": "2026-12-08",
   "title": "Frontend-разработчик",
-  "company": "Ventra",
+  "company": "неизвестно",
   "url": "https://hh.ru/vacancy/139888739",
-  "salary": "неизвестно",
-  "work_format": "Удалённо",
-  "location": "Москва",
+  "salary": "Какая оплата труда?",
+  "work_format": "Формат работы: удалённо, Какой график работы?",
+  "location": "Где располагается место работы?",
   "country": "неизвестно",
-  "text": "Должность: Frontend-разработчик\nКомпания: Ventra\nСсылка: https://hh.ru/vacancy/139888739\nЗарплата: Не указана\nФормат работы: Удалённо\nГород: Москва\n\nОбязанности:\nРазработка и поддержка веб-сайтов, интернет-магазина и CMS на Vue 3 / Nuxt 4;\nВерстка и стилизация интерфейсов (CSS3, SCSS, PostCSS, UnoCSS), адаптивность;\nИнтеграция с REST API;\nSEO-оптимизация Nuxt-приложений;\nНаписание unit-тестов;\nОптимизация производительности;\nРабота с Git, GitLab CI/CD\nНаписание чистого кода и документации, включая API-эндпоинты.\n\nТребования:\nОпыт коммерческой разработки на Vue 3 / Nuxt 4 от 2–3 лет;\nОтличное знание JavaScript (ES2015+) и TypeScript (5.9+);\nГлубокое понимание реактивности Vue 3 и работы Composition API, Pinia, Vue Router;\nОпыт работы с SSR / SSG (Nuxt 4), знание server middleware и умение писать серверные хендлеры на Nuxt;\nПонимание и настройка SEO-оптимизации для Nuxt-приложений;\nВладение VueUse, написание unit-тестов (Vitest, Vue Test Utils), useFetch, useAsyncData;\nХорошие навыки работы с CSS3, SCSS, PostCSS, UnoCSS;\nПонимание принципов Vite / Webpack, умение оптимизировать производительность (Lighthouse-метрики);\nОпыт работы с Git, GitLab CI/CD, REST API.\n\nУсловия:\nКонкурентный уровень заработной платы;\nВозможность развития в рамках международной FMCG-компании;\nВозможность удаленной работы;\nПредоставление корпоративной техники.",
+  "text": "Frontend-разработчик\n\nSalary: Какая оплата труда?\n\nWork format: Формат работы: удалённо, Какой график работы?\n\nLocation: Где располагается место работы?\n\nОбязанности:\n\nРазработка и поддержка веб-сайтов, интернет-магазина и CMS на Vue 3 / Nuxt 4;\n \nВерстка и стилизация интерфейсов (CSS3, SCSS, PostCSS, UnoCSS), адаптивность;\n \nИнтеграция с REST API;\n \nSEO-оптимизация Nuxt-приложений;\n \nНаписание unit-тестов;\n \nОптимизация производительности;\n \nРабота с Git, GitLab CI/CD\n \nНаписание чистой кода и документации, включая API-эндпоинты.\n\nТребования:\n\nОпыт коммерческой разработки на Vue 3 / Nuxt 4 от 2–3 лет;\n \nОтличное знание JavaScript (ES2015+) и TypeScript (5.9+);\n \nГлубокое понимание реактивности Vue 3 и работы Composition API, Pinia, Vue Router;\n \nОпыт работы с SSR / SSG (Nuxt 4), знание server middleware и умение писать серверные хендлеры на Nuxt;\n \nПонимание и настройка SEO-оптимизации для Nuxt-приложений;\n \nВладение VueUse, написание unit-тестов (Vitest, Vue Test Utils), useFetch, useAsyncData;\n \nХорошие навыки работы с CSS3, SCSS, PostCSS, UnoCSS;\n \nПонимание принципов Vite / Webpack, умение оптимизировать производительность (Lighthouse-метрики);\n \nОпыт работы с Git, GitLab CI/CD, REST API.\n\nУсловия: \n\nКонкурентный уровень заработной платы;\n \nВозможность развития в рамках международной FMCG-компании;\n \nВозможность удаленной работы;\n \nПредоставление корпоративной техники.",
   "warnings": [],
   "links": [],
   "text_extraction": {
     "version": 1,
-    "method": "plain_text"
+    "method": "main"
   },
   "applicant_locations": [],
-  "source_count": 1,
-  "must_include": [],
+  "id": "hh_139888739",
+  "archived": false,
   "score": 81.03,
   "score_breakdown": {
     "role": 35,
@@ -26,7 +23,7 @@
     "work_format": 15,
     "whitelist": 0
   },
-  "threshold": 30,
+  "threshold": 25,
   "role": {
     "id": "frontend",
     "name": "Frontend-разработчик",
@@ -85,14 +82,18 @@
     "compatible": true,
     "reason": "Удалённый формат доступен.",
     "evidence": [
-      "Удалённо",
-      "Формат работы: Удалённо",
+      "Формат работы: удалённо, Какой график работы?",
+      "Work format: Формат работы: удалённо, Какой график работы?",
       "Возможность удаленной работы;"
     ]
   },
   "decision": "подходит",
   "reasons": [
-    "Оценка 81.03 достигает порога 30; формат совместим."
+    "Оценка 81.03 достигает порога 25; формат совместим."
   ],
-  "profile_todos": []
+  "profile_todos": [],
+  "must_include": [],
+  "schema_version": 2,
+  "source_count": 1,
+  "first_seen": "2026-12-08"
 }

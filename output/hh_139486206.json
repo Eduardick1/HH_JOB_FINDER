@@ -1,0 +1,52 @@
+{
+  "title": "Full Stack Software Engineer (Java / React)",
+  "company": "неизвестно",
+  "url": "https://hh.ru/vacancy/139486206",
+  "salary": "Какая оплата труда?",
+  "work_format": "Формат работы: удалённо, Какой график работы?",
+  "location": "Где располагается место работы?, Минск",
+  "country": "неизвестно",
+  "text": "Full Stack Software Engineer (Java / React)\n\nSalary: Какая оплата труда?\n\nWork format: Формат работы: удалённо, Какой график работы?\n\nLocation: Где располагается место работы?, Минск\n\nAt Syberry, we believe that great software starts with a simple principle: being a strategic partner who helps clients achieve their goals.\n \nWe are a global team that builds custom software for industries ranging from finance to healthcare. Our mission is to raise the bar for the entire software industry; that's why we invest in strong engineering practices, automation, and clear processes to make our work predictable, efficient, and meaningful.\n \nJoin us as a Full Stack Software Engineer (Java / React) to drive cutting-edge solutions while growing in a collaborative, forward-thinking environment.\n \nThe Project\n \nWe help our client build a modern ERP solution for a construction services company. The goal is to replace a fragmented setup of custom software, Excel, PDF tools, and third-party solutions with one centralized system covering key business processes such as bidding, project calculations, inventory, team allocation, payroll, service acceptance, and role-based access.\n\nThe new solution will help streamline operations across departments, reduce manual work and errors, and provide a more scalable and maintainable platform for the business.\n \nResponsibilities\n\nDesign and develop new features across both frontend and backend\n \nMaintain and enhance existing functionality\n \nInvestigate and fix defects, refactor code, and address technical debt\n \nWrite maintainable, reliable, and well-tested code\n \nParticipate in technical discussions, solution design, code reviews, and estimations\n \nCollaborate with QA, Business Analyst, Tech Lead, and Project Manager throughout the development lifecycle\n \nCommunicate directly with clients through written communication and weekly calls\n \nContribute to improving engineering practices, development workflows, and project processes\n \nUse modern development tools, including AI-assisted tools, to improve development efficiency and quality\n\nRequirements\n\nAt least 1 year of experience with Java and hands-on experience with Spring / Spring MVC\n \nSolid understanding of frontend and backend development principles and the ability to work independently across both areas\n \nGood understanding of software design principles, application architecture, and maintainable code practices\n \nExperience designing and working with REST APIs\n \nExperience with relational databases such as MySQL\n \nUnderstanding of automated testing principles and experience writing unit and/or integration tests\n \nEnglish level B1+, with the ability to communicate with the client\n \nUnderstanding of application security and secure development practices\n \nExperience contributing to architectural or technical design decisions\n\nOptional Requirements\n\nStrong software engineering experience with TypeScript and React\n \nExperience with cloud platforms such as AWS, Azure, or others\n \nExperience with CI/CD pipelines and automated deployment processes\n \nExperience using AI/LLM-based development tools in commercial or personal projects and an interest in incorporating them into everyday engineering workflows\n \nExperience with performance monitoring, troubleshooting, and optimization",
+  "warnings": [],
+  "links": [],
+  "text_extraction": {
+    "version": 1,
+    "method": "main"
+  },
+  "applicant_locations": [],
+  "id": "hh_139486206",
+  "archived": false,
+  "score": 15,
+  "score_breakdown": {
+    "role": 0,
+    "skills": 0,
+    "work_format": 15,
+    "whitelist": 0
+  },
+  "threshold": 25,
+  "role": "неизвестно",
+  "matched_skills": [],
+  "unconfirmed_skills": [],
+  "skill_weights": {
+    "matched": 0,
+    "total": 0
+  },
+  "whitelist_matches": [],
+  "blacklist_matches": [],
+  "work_policy": {
+    "compatible": true,
+    "reason": "Удалённый формат доступен.",
+    "evidence": [
+      "Формат работы: удалённо, Какой график работы?",
+      "Work format: Формат работы: удалённо, Какой график работы?"
+    ]
+  },
+  "decision": "проверить",
+  "reasons": [
+    "Не удалось надёжно определить роль по названию."
+  ],
+  "profile_todos": [],
+  "must_include": [],
+  "schema_version": 2,
+  "source_count": 1
+}

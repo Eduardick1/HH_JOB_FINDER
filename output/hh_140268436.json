@@ -1,0 +1,51 @@
+{
+  "title": "Full stack разработчик (Middle)",
+  "company": "неизвестно",
+  "url": "https://hh.ru/vacancy/140268436",
+  "salary": "неизвестно",
+  "work_format": "Формат работы: на месте работодателя или гибрид, Какой график работы?",
+  "location": "Где располагается место работы?, Санкт-Петербург, улица Марата, 51, Санкт-Петербург, улица Марата, 51, Показать на большой карте, Показать на большой карте",
+  "country": "неизвестно",
+  "text": "Full stack разработчик (Middle)\n\nWork format: Формат работы: на месте работодателя или гибрид, Какой график работы?\n\nLocation: Где располагается место работы?, Санкт-Петербург, улица Марата, 51, Санкт-Петербург, улица Марата, 51, Показать на большой карте, Показать на большой карте\n\nПривет, будущий коллега!\n \nНеватех — продуктовая IT компания на стеке современных fintech технологий https://nevatech.dev.\n \nСейчас мы в поиске опытного fullstack разработчика, который станет важной частью команды в Санкт-Петербурге и примет участие в создании новых проектов и развитии текущих.\n \nЧем предстоит заниматься\n\nРазработка и поддержка frontend приложений на Vue 3/Nuxt 3\n \nРазработка и поддержка backend сервисов на Node.js\n \nИнтеграция frontend и backend компонентов\n \nОптимизация кода и производительности приложений\n \nПроектирование архитектуры новых решений\n \nРабота с распределенными системами\n\nНаш стек\n \nFrontend\n \nVue 3, Nuxt 3, Pinia, TypeScript, JavaScript, HTML5, CSS3, SCSS, Vite\n \nBackend\n \nTypeScript, Node.js, Express.js, WebSocket (Socket.IO)\n \nБазы данных\n \nMongoDB, PostgreSQL, MariaDB, MySQL\n \nИнфраструктура\n \nRabbitMQ, Apache Kafka, Docker, CI/CD\n \nЧего мы ждём\n \nFrontend\n\nУверенное владение Vue 3 и Nuxt 3\n \nОпыт с Composition API и реактивностью Vue\n \nЗнание TypeScript и современного JavaScript\n \nПонимание responsive design и кроссбраузерность\n\nBackend\n\nУверенное владение TypeScript и Node.js\n \nОпыт работы с реляционными и NoSQL БД\n \nПрактический опыт построения высоконагруженных систем\n \nОпыт работы с message brokers (RabbitMQ/Kafka)\n\nОбщие навыки\n\nПроектирование масштабируемой архитектуры\n \nЗнание HTTP/HTTPS, REST API\n \nОпыт с WebSocket для real-time коммуникаций\n \nПонимание принципов безопасности web-приложений\n\nБудет плюсом\n\nМикросервисная архитектура\n \nSOLID, DDD, Clean Architecture\n \nDocker и Kubernetes\n \nCI/CD практики\n \nGraphQL\n \nUX/UI принципы\n \nТестирование (Unit, Integration, E2E)\n\nУсловия\n\nРабота в аккредитованной IT-компании (подходим под условия IT-ипотеки)\n \nОфициальное оформление, \"белая\" зарплата, ДМС со стоматологией\n \nКомфортный офис с зоной отдыха, SonyPlaystation, теннисным столом\n \nГибрид из офиса в центре Санкт-Петербурга\n\nЕсли ты ищешь команду, где ценят экспертизу, готовы давать сложные задачи и возможность влиять на процессы — откликайся!",
+  "warnings": [],
+  "links": [],
+  "text_extraction": {
+    "version": 1,
+    "method": "main"
+  },
+  "applicant_locations": [],
+  "id": "hh_140268436",
+  "archived": false,
+  "score": 0,
+  "score_breakdown": {
+    "role": 0,
+    "skills": 0,
+    "work_format": 0,
+    "whitelist": 0
+  },
+  "threshold": 25,
+  "role": "неизвестно",
+  "matched_skills": [],
+  "unconfirmed_skills": [],
+  "skill_weights": {
+    "matched": 0,
+    "total": 0
+  },
+  "whitelist_matches": [],
+  "blacklist_matches": [],
+  "work_policy": {
+    "compatible": false,
+    "reason": "Обязательный офис или гибрид в России.",
+    "evidence": [
+      "Формат работы: на месте работодателя или гибрид, Какой график работы?"
+    ]
+  },
+  "decision": "отклонена",
+  "reasons": [
+    "Обязательный офис или гибрид в России."
+  ],
+  "profile_todos": [],
+  "must_include": [],
+  "schema_version": 2,
+  "source_count": 1
+}

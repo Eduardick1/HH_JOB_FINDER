@@ -1,0 +1,95 @@
+{
+  "title": "Frontend Developer",
+  "company": "неизвестно",
+  "url": "https://hh.ru/vacancy/139943525",
+  "salary": "неизвестно",
+  "work_format": "Формат работы: на месте работодателя, Какой график работы?",
+  "location": "Где располагается место работы?, Фергана, махаллинский сход граждан Урмончилар, Фергана, махаллинский сход граждан Урмончилар, Показать на большой карте, Показать на большой карте",
+  "country": "неизвестно",
+  "text": "Frontend Developer\n\nWork format: Формат работы: на месте работодателя, Какой график работы?\n\nLocation: Где располагается место работы?, Фергана, махаллинский сход граждан Урмончилар, Фергана, махаллинский сход граждан Урмончилар, Показать на большой карте, Показать на большой карте\n\nYour team \n \nWe're looking for a Frontend Developer to join our growing development team in Fergana. You'll build the user interface of an in-house ERP for a US-based industrial engineering company. The system follows every job from the first customer call through design, pricing, manufacturing and on-site installation. It's a cross-platform desktop app for macOS and Windows that works fully offline and syncs to the cloud. \n \nThe ideal candidate cares about user experience, writes clean and maintainable UI code, and enjoys picking up new technologies, because this isn't a typical browser-based stack.\n \n🚀 Your role\n\nWork with the client to understand how their office and shop staff work, and design UI solutions\n\nBuild and maintain desktop screens using a declarative UI framework, one module at a time\n\nExtend and maintain the shared component library (lists, detail panes, grids, forms, dialogs)\n\nWire screens to the application's data and business logic\n\nBuild data-heavy views: bills of materials, pricing grids, schedules and calendars, maps and routes\n\nResponsibility for the whole development cycle - planning, designing, building.\n\nRegular communication with the client\n\n🧩 Requirements\n\nStrong analytical, problem-solving and debugging skills\n\nA proactive, learning-oriented approach to work\n\nA passion for helping others grow\n\nAt least 2 years of professional frontend experience (React.js, Next.js, JavaScript/TypeScript or similar)\n\nStrong grasp of component-based UI architecture, state management and layout\n\nGood eye for UX in data-dense business applications (tables, forms, multi-pane layouts)\n\nWilling to learn new languages and UI frameworks, because the codebase isn't JavaScript\n\nStrong communication and collaboration skills, and IELTS 6.5 or equivalent\n\nSenior-level candidates (5+ years of experience) are encouraged to apply and may be considered for higher compensation and leadership responsibilities.\n \n💡Extra Kudos\n\n🦀 Experience with Rust, or real eagerness to learn it\n\nExperience with declarative or native UI frameworks (Slint, QML/Qt, SwiftUI, Flutter or similar)\n\nDesktop app development for macOS and/or Windows\n\nExperience with Git and collaborative development workflows (feature branches, code review, CI)\n\nFamiliarity with offline-first apps, local databases (SQLite) or data sync\n\nExperience with maps and routing (Apple MapKit, Google Maps, Mapbox or similar)\n\nExperience with PDF or document generation (Typst, React-PDF, PDFKit or similar)\n\nExperience with 2D drawing or vector graphics (SVG, canvas, technical or CAD-style drawings)\n\nLeadership or mentorship experience (with higher pay and scope of responsibility)\n\n💰Compensation and Benefits\n\nCompetitive salary packages:\n\nSenior Developers: $1,200–$2,500+\n\nMid-level Developers: $800–$1,200\n\nJunior Developers: $500–$800\n\nFlexible working hours and a results-driven environment\n\nCollaborative and professional working environment\n\nExposure to international software projects and clients\n\nRegular technical and management training sessions\n\nCareer mentoring from senior engineers\n\nPaid vacation and performance-based incentives",
+  "warnings": [],
+  "links": [],
+  "text_extraction": {
+    "version": 1,
+    "method": "main"
+  },
+  "applicant_locations": [],
+  "id": "hh_139943525",
+  "archived": false,
+  "score": 82.59,
+  "score_breakdown": {
+    "role": 35,
+    "skills": 32.59,
+    "work_format": 15,
+    "whitelist": 0
+  },
+  "threshold": 25,
+  "role": {
+    "id": "frontend",
+    "name": "Frontend-разработчик",
+    "tier": "primary",
+    "alias": "frontend developer",
+    "source": "title"
+  },
+  "matched_skills": [
+    {
+      "id": "layout",
+      "weight": 6,
+      "aliases": [
+        "layout"
+      ]
+    },
+    {
+      "id": "javascript",
+      "weight": 5,
+      "aliases": [
+        "JavaScript",
+        "JS"
+      ]
+    },
+    {
+      "id": "typescript",
+      "weight": 4,
+      "aliases": [
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "react",
+      "weight": 4,
+      "aliases": [
+        "React",
+        "React.js"
+      ]
+    },
+    {
+      "id": "git",
+      "weight": 2,
+      "aliases": [
+        "Git"
+      ]
+    }
+  ],
+  "unconfirmed_skills": [],
+  "skill_weights": {
+    "matched": 21,
+    "total": 29
+  },
+  "whitelist_matches": [],
+  "blacklist_matches": [],
+  "work_policy": {
+    "compatible": true,
+    "reason": "Офис/гибрид находится вне России.",
+    "evidence": [
+      "We're looking for a Frontend Developer to join our growing development team in Fergana. You'll build the user interface of an in-house ERP for a US-based industrial engineering company. The system follows every job from the first customer call through design, pricing, manufacturing and on-site installation. It's a cross-platform desktop app for macOS and Windows that works fully offline and syncs to the cloud."
+    ]
+  },
+  "decision": "подходит",
+  "reasons": [
+    "Оценка 82.59 достигает порога 25; формат совместим."
+  ],
+  "profile_todos": [],
+  "must_include": [],
+  "schema_version": 2,
+  "source_count": 1
+}

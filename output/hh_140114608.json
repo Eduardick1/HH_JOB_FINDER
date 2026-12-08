@@ -1,24 +1,21 @@
 {
-  "schema_version": 2,
-  "id": "hh_140114608",
-  "first_seen": "2026-12-08",
   "title": "Intern Front-end Developer",
-  "company": "Itransition",
+  "company": "неизвестно",
   "url": "https://hh.ru/vacancy/140114608",
-  "salary": "неизвестно",
-  "work_format": "Удалённо",
-  "location": "Ташкент",
+  "salary": "Какая оплата труда?",
+  "work_format": "Формат работы: удалённо, Какой график работы?",
+  "location": "Где располагается место работы?, Ташкент",
   "country": "неизвестно",
-  "text": "Должность: Intern Front-end Developer\nКомпания: Itransition\nСсылка: https://hh.ru/vacancy/140114608\nЗарплата: Не указана\nФормат работы: Удалённо\nГород: Ташкент\n\ntransition invites you to join our free internship for commercial software development.\nApplicants will have to pass an entrance test. Please apply with a resume and after we consider your application, we will get back to you with more details.\n\nInternship outline:\nAttending lectures and seminars\nPerforming software development tasks\nIndependent study of training materials\nTeam work\nImplementing a project on fully-functional web application development\n\nWhat we expect from you:\nBasic knowledge in programming (JavaScript)\nUnderstanding of principles of web-development\nUnderstanding of basics of version control systems (Git, Subversion)\nCommand of English, at least enough to understand technical texts\nA drive to learn\n\nWhat we offer:\n2-month internship with the possibility of further employment via a world leading software development company (according to Forrester, Deloitte and Zinnov Research).\nProjects for such clients as PayPal, Wargaming, Xerox, Philips, adidas and Toyota\nCompetitive compensation that depends on your qualification and skills\nCareer development system with clear skill qualifications\nFlexible working hours aligned to your schedule\nOptions to work remotely\nCorporate medical insurance covering services of private and public medical centers\nEnglish courses online\nCorporate parties and events for employees and their children\nInternal conferences, workshops and meetups for learning and experience sharing\nGym membership compensation, corporate sport competitions (cybersport included)\n5 days of paid sick leave per year with no obligation to submit a sick-leave certificate",
+  "text": "Intern Front-end Developer\n\nSalary: Какая оплата труда?\n\nWork format: Формат работы: удалённо, Какой график работы?\n\nLocation: Где располагается место работы?, Ташкент\n\ntransition invites you to join our free internship for commercial software development.\n\nApplicants will have to pass an entrance test. Please apply with a resume and after we consider your application, we will get back to you with more details.\n \nInternship outline:\n\nAttending lectures and seminars\n \nPerforming software development tasks\n \nIndependent study of training materials\n \nTeam work\n \nImplementing a project on fully-functional web application development\n\nWhat we expect from you:\n\nBasic knowledge in programming (JavaScript)\n\nUnderstanding of principles of web-development\n \nUnderstanding of basics of version control systems (Git, Subversion)\n \nCommand of English, at least enough to understand technical texts\n \nA drive to learn\n\nWhat we offer:\n\n2-month internship with the possibility of further employment via a world leading software development company (according to Forrester, Deloitte and Zinnov Research).\n\nProjects for such clients as PayPal, Wargaming, Xerox, Philips, adidas and Toyota\n \nCompetitive compensation that depends on your qualification and skills\n \nCareer development system with clear skill qualifications\n \nFlexible working hours aligned to your schedule\n \nOptions to work remotely\n \nCorporate medical insurance covering services of private and public medical centers\n \nEnglish courses online\n \nCorporate parties and events for employees and their children\n \nInternal conferences, workshops and meetups for learning and experience sharing\n \nGym membership compensation, corporate sport competitions (cybersport included)\n \n5 days of paid sick leave per year with no obligation to submit a sick-leave certificate",
   "warnings": [],
   "links": [],
   "text_extraction": {
     "version": 1,
-    "method": "plain_text"
+    "method": "main"
   },
   "applicant_locations": [],
-  "source_count": 1,
-  "must_include": [],
+  "id": "hh_140114608",
+  "archived": false,
   "score": 60.86,
   "score_breakdown": {
     "role": 35,
@@ -26,7 +23,7 @@
     "work_format": 15,
     "whitelist": 0
   },
-  "threshold": 30,
+  "threshold": 25,
   "role": {
     "id": "frontend",
     "name": "Frontend-разработчик",
@@ -61,13 +58,19 @@
     "compatible": true,
     "reason": "Удалённый формат доступен.",
     "evidence": [
-      "Удалённо",
-      "Формат работы: Удалённо"
+      "Формат работы: удалённо, Какой график работы?",
+      "Work format: Формат работы: удалённо, Какой график работы?"
     ]
   },
   "decision": "подходит",
   "reasons": [
-    "Оценка 60.86 достигает порога 30; формат совместим."
+    "Оценка 60.86 достигает порога 25; формат совместим."
   ],
-  "profile_todos": []
+  "profile_todos": [],
+  "must_include": [
+    "Applicants will have to pass an entrance test. Please apply with a resume and after we consider your application, we will get back to you with more details."
+  ],
+  "schema_version": 2,
+  "source_count": 1,
+  "first_seen": "2026-12-08"
 }

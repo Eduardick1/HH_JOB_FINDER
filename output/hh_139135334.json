@@ -26,7 +26,7 @@
     "work_format": 15,
     "whitelist": 0
   },
-  "threshold": 30,
+  "threshold": 25,
   "role": {
     "id": "frontend",
     "name": "Frontend-разработчик",
@@ -83,7 +83,7 @@
   },
   "decision": "подходит",
   "reasons": [
-    "Оценка 73.28 достигает порога 30; формат совместим."
+    "Оценка 73.28 достигает порога 25; формат совместим."
   ],
   "profile_todos": []
 }

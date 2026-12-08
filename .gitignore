@@ -11,6 +11,7 @@ __pycache__/
 .coverage
 htmlcov/
 tmp/
+.local/
 
 # Saved pages can contain account information; never upload them.
 /inbox/

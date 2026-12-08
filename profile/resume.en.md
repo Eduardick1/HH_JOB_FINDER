@@ -30,6 +30,12 @@ Frontend developer with over 4 years of professional experience across an in-hou
 
 ## WORK EXPERIENCE
 
+### Frontend Developer / HTML & CSS Developer | WGG
+July 2026 – present
+
+- Develop and build websites for WGG, an advertising agency, using Webflow, Tilda, Shopify and WordPress.
+- Build responsive pages and interfaces and work with content in CMS platforms.
+
 ### Frontend / Fullstack Developer | Freelance
 
 May 2023 - Present | Project-based work alongside primary employment

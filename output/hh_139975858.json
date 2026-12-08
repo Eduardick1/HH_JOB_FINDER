@@ -28,7 +28,7 @@
     "work_format": 15,
     "whitelist": 0
   },
-  "threshold": 30,
+  "threshold": 25,
   "role": {
     "id": "integrator",
     "name": "Интегратор CRM и API",
@@ -65,7 +65,7 @@
   },
   "decision": "подходит",
   "reasons": [
-    "Оценка 45.62 достигает порога 30; формат совместим."
+    "Оценка 45.62 достигает порога 25; формат совместим."
   ],
   "profile_todos": []
 }

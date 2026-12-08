@@ -1,0 +1,19 @@
+version: 1
+auto_publish_learning: true
+limits:
+  applications: 25
+  messages: 50
+  vacancies: 500
+browser:
+  channel: chrome
+  headless: false
+  timeout_ms: 30000
+  max_steps: 20
+api:
+  base_url: https://api.hh.ru
+  timeout_seconds: 25
+  user_agent: WorkFinder/2.0 (ed.sushh@gmail.com)
+codex:
+  command: codex
+  model: null
+  timeout_seconds: 180

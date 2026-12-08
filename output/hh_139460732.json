@@ -1,0 +1,80 @@
+{
+  "title": "Senior Frontend Engineer — Workflows & Application UI (Abu Dhabi)",
+  "company": "неизвестно",
+  "url": "https://hh.ru/vacancy/139460732",
+  "salary": "Какая оплата труда?",
+  "work_format": "Формат работы: на месте работодателя, Какой график работы?",
+  "location": "Где располагается место работы?, Абу-Даби, Абу-Даби, Показать на большой карте, Показать на большой карте",
+  "country": "неизвестно",
+  "text": "Senior Frontend Engineer — Workflows & Application UI (Abu Dhabi)\n\nSalary: Какая оплата труда?\n\nWork format: Формат работы: на месте работодателя, Какой график работы?\n\nLocation: Где располагается место работы?, Абу-Даби, Абу-Даби, Показать на большой карте, Показать на большой карте\n\nRubius is a group of IT companies based in Tomsk, Russia. For 21 years, we have been developing software for manufacturing, oil and gas, construction, energy, logistics, and education. Over this time, we have delivered more than 300 projects for 150+ clients, including major Russian corporations and global top 500 companies such as Rosatom, Gazprom Neft, Rosneft, DKC, ASCON, and PIK. 71% of our clients return to us with new projects, and we consider this the ultimate measure of our work.\n \nOur solutions help build residential properties and industrial facilities, manage projects and HR processes, monitor urban infrastructure, train oil industry professionals in the Far North, and much more.\n \nJob Description\n \nWe are looking for a Senior Frontend Engineer to modernize enterprise workflows by replacing Spotfire Text Areas, Action Controls, Document Properties, and IronPython automation scripts with a modern, guided multi-step workflow application.\n \nKey Responsibilities:\n\nDevelop complex, multi-step engineering workflows using React and TypeScript.\n\nDesign and implement state machines for workflow management, including undo/redo functionality and saved user sessions.\n\nBuild desktop-like web workspaces with dockable and resizable multi-pane layouts.\n\nImplement SSO/RBAC security, automated reporting, and data exports.\n\nMigrate legacy IronPython UI scripts into deterministic, testable TypeScript workflow state machines.\n\nDevelop and maintain end-to-end tests using Playwright.\n\nRequirements:\n\nStrong experience with React and TypeScript.\n\nExpertise in complex workflow state management using XState, Zustand, or similar technologies.\n\nExperience implementing multi-step workflows, undo/redo stacks, and saved user bookmarks/sessions.\n\nExperience building dockable, resizable multi-pane layouts using FlexLayout or similar libraries.\n\nKnowledge of SSO, RBAC, automated reporting, and export functionality.\n\nHands-on experience with Playwright for E2E testing.\n\nAbility to convert stateful, imperative IronPython UI scripts into deterministic, testable TypeScript workflow state machines.\n\nWhat We Offer\n \nOur employees are the main asset of Rubius. We support creative freedom and the soar of engineering thought. We strive to ensure that every member of our team realizes their potential. We care about our employees. Here, both remote and in-office teams feel maximally comfortable.\n \nAbout Work and Compensation:\n\nOfficial employment for 12 months\n\nInternational team and great project\n\nAll the expenses on us\n\nSupport during the project work\n\nPersonal manager at hand\n\nTo get to know us better, search for \"Rubius\" in your browsers.\n \nWe will be happy to work in a team with people who love what they do!\n \nPlease note that the employment contract will be for a fixed term of 12 months on premises in Abu Dhabi!\n \n-\n \nRubius — группа ИТ-компаний из Томска. Мы 21 год разрабатываем программное обеспечение для промышленности, нефтегаза, строительства, энергетики, логистики и образования. За 21 год сделали больше 300 проектов для 150+ заказчиков. Среди них крупнейшие российские корпорации и компании из мирового топ-500: Росатом, Газпром нефть, Роснефть, ДКС, АСКОН, ПИК. 71% клиентов возвращаются к нам с новыми задачами, и для нас это главная оценка нашей работы.\n \nНаши решения помогают строить жильё и заводы, управлять проектами, HR-процессами, следить за городской инфраструктурой, обучать нефтяников на Крайнем Севере и многое другое.\n \nОписание вакансии\n \nМы ищем Senior Frontend Engineer для модернизации корпоративных рабочих процессов путём замены компонентов Spotfire Text Areas, Action Controls, Document Properties и скриптов автоматизации IronPython на современное приложение с управляемыми многоэтапными рабочими процессами.\n \nОсновные обязанности:\n\nРазрабатывать сложные многоэтапные рабочие процессы с использованием React и TypeScript.\n\nПроектировать и реализовывать конечные автоматы для управления рабочими процессами, включая функции отмены и повтора действий (undo/redo), а также сохранение пользовательских сессий.\n\nСоздавать веб-интерфейсы, аналогичные десктопным приложениям, с возможностью закрепления и изменения размеров панелей.\n\nРеализовывать механизмы безопасности SSO/RBAC, автоматизированную отчётность и экспорт данных.\n\nПереносить устаревшие UI-скрипты IronPython в детерминированные, тестируемые конечные автоматы на TypeScript.\n\nРазрабатывать и поддерживать сквозные (E2E) тесты с использованием Playwright.\n\nТребования:\n\nУверенный опыт работы с React и TypeScript.\n\nЭкспертные знания в области управления состоянием сложных рабочих процессов с использованием XState, Zustand или аналогичных технологий.\n\nОпыт реализации многоэтапных рабочих процессов, механизмов отмены и повтора действий (undo/redo), сохранения пользовательских закладок и сессий.\n\nОпыт разработки многопанельных интерфейсов с возможностью закрепления и изменения размеров панелей с использованием FlexLayout или аналогичных библиотек.\n\nЗнание SSO, RBAC, автоматизированной отчётности и механизмов экспорта данных.\n\nПрактический опыт использования Playwright для E2E-тестирования.\n\nУмение преобразовывать императивные UI-скрипты IronPython с сохранением состояния в детерминированные, тестируемые конечные автоматы на TypeScript.\n\nЧто мы предлагаем\n \nНаши сотрудники — главный актив Рубиуса. Мы поддерживаем творческую свободу и полёт инженерной мысли. Мы стремимся к тому, чтобы каждый член нашей команды реализовал свой потенциал. Мы заботимся о наших сотрудниках. У нас как удалённые, так и офисные команды чувствуют себя максимально комфортно.\n \nОб условиях работы и компенсации:\n\nОфициальное трудоустройство на 12 месяцев\n\nМеждународная команда и отличный проект\n\nВсе расходы за наш счёт\n\nПоддержка во время работы над проектом\n\nПерсональный менеджер всегда на связи\n\nЧтобы узнать нас лучше, найдите «Рубиус» в поисковой системе.\n \nМы будем рады работать в одной команде с людьми, которые любят своё дело!\n \nОбратите внимание, что трудовой договор будет заключён на фиксированный срок 12 месяцев с работой в офисе в Абу-Даби!",
+  "warnings": [],
+  "links": [],
+  "text_extraction": {
+    "version": 1,
+    "method": "main"
+  },
+  "applicant_locations": [],
+  "id": "hh_139460732",
+  "archived": false,
+  "score": 65.52,
+  "score_breakdown": {
+    "role": 35,
+    "skills": 15.52,
+    "work_format": 15,
+    "whitelist": 0
+  },
+  "threshold": 25,
+  "role": {
+    "id": "frontend",
+    "name": "Frontend-разработчик",
+    "tier": "primary",
+    "alias": "frontend",
+    "source": "title"
+  },
+  "matched_skills": [
+    {
+      "id": "typescript",
+      "weight": 4,
+      "aliases": [
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "react",
+      "weight": 4,
+      "aliases": [
+        "React"
+      ]
+    },
+    {
+      "id": "testing",
+      "weight": 2,
+      "aliases": [
+        "testing"
+      ]
+    }
+  ],
+  "unconfirmed_skills": [],
+  "skill_weights": {
+    "matched": 10,
+    "total": 29
+  },
+  "whitelist_matches": [],
+  "blacklist_matches": [],
+  "work_policy": {
+    "compatible": true,
+    "reason": "Удалённый формат доступен.",
+    "evidence": [
+      "Our employees are the main asset of Rubius. We support creative freedom and the soar of engineering thought. We strive to ensure that every member of our team realizes their potential. We care about our employees. Here, both remote and in-office teams feel maximally comfortable.",
+      "Наши сотрудники — главный актив Рубиуса. Мы поддерживаем творческую свободу и полёт инженерной мысли. Мы стремимся к тому, чтобы каждый член нашей команды реализовал свой потенциал. Мы заботимся о наших сотрудниках. У нас как удалённые, так и офисные команды чувствуют себя максимально комфортно."
+    ]
+  },
+  "decision": "подходит",
+  "reasons": [
+    "Оценка 65.52 достигает порога 25; формат совместим."
+  ],
+  "profile_todos": [],
+  "must_include": [],
+  "schema_version": 2,
+  "source_count": 1
+}

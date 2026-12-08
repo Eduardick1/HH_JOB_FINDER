@@ -1,0 +1,71 @@
+{
+  "title": "Frontend Mentor",
+  "company": "неизвестно",
+  "url": "https://hh.ru/vacancy/140129240",
+  "salary": "неизвестно",
+  "work_format": "Формат работы: на месте работодателя, Какой график работы?",
+  "location": "Где располагается место работы?, Андижан, улица Миллий Тикланиш, 11V, Андижан, улица Миллий Тикланиш, 11V, Показать на большой карте, Показать на большой карте",
+  "country": "неизвестно",
+  "text": "Frontend Mentor\n\nWork format: Формат работы: на месте работодателя, Какой график работы?\n\nLocation: Где располагается место работы?, Андижан, улица Миллий Тикланиш, 11V, Андижан, улица Миллий Тикланиш, 11V, Показать на большой карте, Показать на большой карте\n\nAndijonda eng tez rivojlanayotgan Meta IT markazimiz kengayayotgani sababli kuchli bilimga ega Frontend va Backend mutaxassislarni jamoamizga taklif qilamiz!\n \nMarkazimiz 15 ga yaqin IT soxalar bo’yicha ta’lim beruvchi innovatsion markaz hisoblanadi.\n \nVazifalar:\n\n7–19 yoshli o'quvchilarga Dasturlash tillarini mukammal o'rgatish\n \nMarkaz o'quv dasturi asosida darslarni tushunarli va amaliy tarzda olib borish\n \nHar bir o'quvchini natijaga olib chiqish\n \n Talablar: \n \nHTML, CSS, JavaScript, Php/Python bo'yicha mustahkam bilim\n \nZamonaviy framework'lar bilan ishlash tajribasi\n \nMurakkab mavzuni oddiy tilda tushuntira olish\n \nMas'uliyatlilik va vaqtga rioya qilish\n \nO'qitish tajribasi afzallik hisoblanadi\n \n Shartlar: \n \nSenior Dasturchilar bilan doimiy networking\n \n300$ dan 1500$ gacha maosh (bilim, tajriba va guruhlar soniga qarab)\n \nIsh grafik 9:00–18:00 yoki 13:00–18:00 (kelishilgan holda)\n \nShahar markazidagi zamonaviy ofislar\n \nKuchli jamoa va doimiy o'sish imkoniyati\n \nMentorlikdan - Rahbarlik lavozimigacha ko'tarilish imkoniyati\n \nO'z vaqtida to'lanadigan va o'suvchi maosh",
+  "warnings": [],
+  "links": [],
+  "text_extraction": {
+    "version": 1,
+    "method": "main"
+  },
+  "applicant_locations": [],
+  "id": "hh_140129240",
+  "archived": false,
+  "score": 52.07,
+  "score_breakdown": {
+    "role": 35,
+    "skills": 17.07,
+    "work_format": 0,
+    "whitelist": 0
+  },
+  "threshold": 25,
+  "role": {
+    "id": "frontend",
+    "name": "Frontend-разработчик",
+    "tier": "primary",
+    "alias": "frontend",
+    "source": "title"
+  },
+  "matched_skills": [
+    {
+      "id": "layout",
+      "weight": 6,
+      "aliases": [
+        "HTML",
+        "CSS"
+      ]
+    },
+    {
+      "id": "javascript",
+      "weight": 5,
+      "aliases": [
+        "JavaScript"
+      ]
+    }
+  ],
+  "unconfirmed_skills": [],
+  "skill_weights": {
+    "matched": 11,
+    "total": 29
+  },
+  "whitelist_matches": [],
+  "blacklist_matches": [],
+  "work_policy": {
+    "compatible": null,
+    "reason": "Неизвестно, совместим ли формат работы; проверьте страну и обязательность присутствия.",
+    "evidence": []
+  },
+  "decision": "проверить",
+  "reasons": [
+    "Неизвестно, совместим ли формат работы; проверьте страну и обязательность присутствия."
+  ],
+  "profile_todos": [],
+  "must_include": [],
+  "schema_version": 2,
+  "source_count": 1
+}

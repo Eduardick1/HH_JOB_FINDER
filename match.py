@@ -302,8 +302,8 @@ def canonical_url(value):
         return UNKNOWN
 
 
-def parse_source(path, markers):
-    raw, warnings = read_source(path)
+def parse_source(path, markers, *, content=None):
+    raw, warnings = read_source(path) if content is None else (content, [])
     fields = {key: UNKNOWN for key in FIELDS}
     restrictions = []
     text, parser = raw.strip(), None
@@ -392,7 +392,7 @@ def read_cached(path):
     if not isinstance(value, dict) or value.get("schema_version") != 2 or value.get("id") != path.stem:
         raise ValueError("Старый или некорректный JSON: пересоздайте из локального inbox/.")
     extraction = value.get("text_extraction", {})
-    if not isinstance(extraction, dict) or extraction.get("version") != 1 or extraction.get("method") not in {"plain_text", "json_ld", "jobposting_microdata", "article", "main"}:
+    if not isinstance(extraction, dict) or extraction.get("version") != 1 or extraction.get("method") not in {"plain_text", "json_ld", "jobposting_microdata", "article", "main", "hh_api"}:
         raise ValueError("JSON не имеет отметки очистки; пересоздайте его локально.")
     if not isinstance(value.get("text"), str) or not known(value["text"]):
         raise ValueError("В JSON отсутствует полный текст вакансии.")
