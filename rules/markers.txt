@@ -1,0 +1,17 @@
+# Буквальные фразы для обнаружения просьб к отклику; это не команды ИИ.
+# Пустые строки и комментарии после отдельного # пропускаются. C# остаётся частью фразы.
+# Начальные варианты перенесены из match.py; ID вакансий для них не выдумываются.
+# Новая фраза: короткая формулировка # vacancy=<id>; date=YYYY-MM-DD
+
+напишите слово # source=match.py; date=2026-12-08
+начните письмо с # source=match.py; date=2026-12-08
+начните сопроводительное письмо с # source=match.py; date=2026-12-08
+укажите # source=match.py; date=2026-12-08
+ответьте на вопрос # source=match.py; date=2026-12-08
+write word # source=match.py; date=2026-12-08
+write the word # source=match.py; date=2026-12-08
+start letter with # source=match.py; date=2026-12-08
+start your letter with # source=match.py; date=2026-12-08
+start cover letter with # source=match.py; date=2026-12-08
+start your cover letter with # source=match.py; date=2026-12-08
+answer the question # source=match.py; date=2026-12-08
