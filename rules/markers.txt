@@ -15,3 +15,6 @@ start your letter with # source=match.py; date=2026-12-08
 start cover letter with # source=match.py; date=2026-12-08
 start your cover letter with # source=match.py; date=2026-12-08
 answer the question # source=match.py; date=2026-12-08
+
+в отклике пришлите # vacancy=139975858; date=2026-12-08
+расскажите немного о себе и своём опыте # vacancy=140212469; date=2026-12-08
