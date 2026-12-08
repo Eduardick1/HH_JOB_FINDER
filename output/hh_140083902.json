@@ -38,17 +38,23 @@
     {
       "id": "javascript",
       "weight": 5,
-      "aliases": ["JavaScript"]
+      "aliases": [
+        "JavaScript"
+      ]
     },
     {
       "id": "typescript",
       "weight": 4,
-      "aliases": ["TypeScript"]
+      "aliases": [
+        "TypeScript"
+      ]
     },
     {
       "id": "react",
       "weight": 4,
-      "aliases": ["React"]
+      "aliases": [
+        "React"
+      ]
     }
   ],
   "unconfirmed_skills": [],
@@ -68,6 +74,8 @@
     ]
   },
   "decision": "подходит",
-  "reasons": ["Оценка 70.17 достигает порога 30; формат совместим."],
+  "reasons": [
+    "Оценка 70.17 достигает порога 30; формат совместим."
+  ],
   "profile_todos": []
 }

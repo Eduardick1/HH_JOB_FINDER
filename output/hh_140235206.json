@@ -38,17 +38,23 @@
     {
       "id": "apps_script",
       "weight": 5,
-      "aliases": ["Apps Script"]
+      "aliases": [
+        "Apps Script"
+      ]
     },
     {
       "id": "python",
       "weight": 6,
-      "aliases": ["Python"]
+      "aliases": [
+        "Python"
+      ]
     },
     {
       "id": "api",
       "weight": 3,
-      "aliases": ["API"]
+      "aliases": [
+        "API"
+      ]
     }
   ],
   "unconfirmed_skills": [],
@@ -68,6 +74,8 @@
     ]
   },
   "decision": "подходит",
-  "reasons": ["Оценка 76.25 достигает порога 30; формат совместим."],
+  "reasons": [
+    "Оценка 76.25 достигает порога 30; формат совместим."
+  ],
   "profile_todos": []
 }

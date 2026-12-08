@@ -19,7 +19,7 @@
   "applicant_locations": [],
   "source_count": 1,
   "must_include": [],
-  "score": 30.86,
+  "score": 60.86,
   "score_breakdown": {
     "role": 35,
     "skills": 10.86,
@@ -38,12 +38,16 @@
     {
       "id": "javascript",
       "weight": 5,
-      "aliases": ["JavaScript"]
+      "aliases": [
+        "JavaScript"
+      ]
     },
     {
       "id": "git",
       "weight": 2,
-      "aliases": ["Git"]
+      "aliases": [
+        "Git"
+      ]
     }
   ],
   "unconfirmed_skills": [],
@@ -56,9 +60,14 @@
   "work_policy": {
     "compatible": true,
     "reason": "Удалённый формат доступен.",
-    "evidence": ["Удалённо", "Формат работы: Удалённо"]
+    "evidence": [
+      "Удалённо",
+      "Формат работы: Удалённо"
+    ]
   },
   "decision": "подходит",
-  "reasons": ["Оценка 30.86 достигает порога 30; формат совместим."],
+  "reasons": [
+    "Оценка 60.86 достигает порога 30; формат совместим."
+  ],
   "profile_todos": []
 }

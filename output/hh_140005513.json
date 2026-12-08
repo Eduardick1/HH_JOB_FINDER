@@ -40,17 +40,25 @@
     {
       "id": "layout",
       "weight": 6,
-      "aliases": ["HTML", "CSS", "Sass"]
+      "aliases": [
+        "HTML",
+        "CSS",
+        "Sass"
+      ]
     },
     {
       "id": "javascript",
       "weight": 5,
-      "aliases": ["JavaScript"]
+      "aliases": [
+        "JavaScript"
+      ]
     },
     {
       "id": "typescript",
       "weight": 4,
-      "aliases": ["TypeScript"]
+      "aliases": [
+        "TypeScript"
+      ]
     }
   ],
   "unconfirmed_skills": [],
@@ -69,6 +77,8 @@
     ]
   },
   "decision": "подходит",
-  "reasons": ["Оценка 73.28 достигает порога 30; формат совместим."],
+  "reasons": [
+    "Оценка 73.28 достигает порога 30; формат совместим."
+  ],
   "profile_todos": []
 }

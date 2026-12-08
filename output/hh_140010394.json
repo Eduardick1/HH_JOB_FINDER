@@ -38,27 +38,39 @@
     {
       "id": "wordpress",
       "weight": 6,
-      "aliases": ["WordPress", "WP"]
+      "aliases": [
+        "WordPress",
+        "WP"
+      ]
     },
     {
       "id": "elementor",
       "weight": 3,
-      "aliases": ["Elementor"]
+      "aliases": [
+        "Elementor"
+      ]
     },
     {
       "id": "php",
       "weight": 3,
-      "aliases": ["PHP"]
+      "aliases": [
+        "PHP"
+      ]
     },
     {
       "id": "layout",
       "weight": 6,
-      "aliases": ["HTML", "CSS"]
+      "aliases": [
+        "HTML",
+        "CSS"
+      ]
     },
     {
       "id": "javascript",
       "weight": 5,
-      "aliases": ["JavaScript"]
+      "aliases": [
+        "JavaScript"
+      ]
     }
   ],
   "unconfirmed_skills": [],
@@ -79,6 +91,8 @@
     ]
   },
   "decision": "подходит",
-  "reasons": ["Оценка 88.33 достигает порога 30; формат совместим."],
+  "reasons": [
+    "Оценка 88.33 достигает порога 30; формат совместим."
+  ],
   "profile_todos": []
 }

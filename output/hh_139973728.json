@@ -38,32 +38,48 @@
     {
       "id": "layout",
       "weight": 6,
-      "aliases": ["HTML5", "CSS3"]
+      "aliases": [
+        "HTML5",
+        "CSS3"
+      ]
     },
     {
       "id": "javascript",
       "weight": 5,
-      "aliases": ["JavaScript", "JS"]
+      "aliases": [
+        "JavaScript",
+        "JS"
+      ]
     },
     {
       "id": "typescript",
       "weight": 4,
-      "aliases": ["TypeScript"]
+      "aliases": [
+        "TypeScript"
+      ]
     },
     {
       "id": "vue",
       "weight": 3,
-      "aliases": ["Vue", "Vue.js"]
+      "aliases": [
+        "Vue",
+        "Vue.js"
+      ]
     },
     {
       "id": "git",
       "weight": 2,
-      "aliases": ["Git", "GitLab"]
+      "aliases": [
+        "Git",
+        "GitLab"
+      ]
     },
     {
       "id": "testing",
       "weight": 2,
-      "aliases": ["тестирование"]
+      "aliases": [
+        "тестирование"
+      ]
     }
   ],
   "unconfirmed_skills": [],
@@ -76,9 +92,14 @@
   "work_policy": {
     "compatible": true,
     "reason": "Удалённый формат доступен.",
-    "evidence": ["Удалённо", "Формат работы: Удалённо"]
+    "evidence": [
+      "Удалённо",
+      "Формат работы: Удалённо"
+    ]
   },
   "decision": "подходит",
-  "reasons": ["Оценка 84.14 достигает порога 30; формат совместим."],
+  "reasons": [
+    "Оценка 84.14 достигает порога 30; формат совместим."
+  ],
   "profile_todos": []
 }

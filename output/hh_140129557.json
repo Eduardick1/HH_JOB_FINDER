@@ -38,7 +38,10 @@
     {
       "id": "support",
       "weight": 3,
-      "aliases": ["technical support", "support"]
+      "aliases": [
+        "technical support",
+        "support"
+      ]
     }
   ],
   "unconfirmed_skills": [],
@@ -57,7 +60,9 @@
       "100% удаленный формат: работа из любой удобной локации по часовому поясу Центральной Европы (CET);"
     ]
   },
-  "decision": "ниже порога",
-  "reasons": ["Оценка 46.14 ниже порога 30."],
+  "decision": "подходит",
+  "reasons": [
+    "Оценка 46.14 достигает порога 30; формат совместим."
+  ],
   "profile_todos": []
 }

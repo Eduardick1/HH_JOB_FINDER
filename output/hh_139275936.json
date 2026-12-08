@@ -41,7 +41,11 @@
     {
       "id": "layout",
       "weight": 6,
-      "aliases": ["HTML", "CSS", "HTML/CSS"]
+      "aliases": [
+        "HTML",
+        "CSS",
+        "HTML/CSS"
+      ]
     }
   ],
   "unconfirmed_skills": [],
@@ -61,7 +65,9 @@
       "Удалённый формат."
     ]
   },
-  "decision": "ниже порога",
-  "reasons": ["Оценка 52.27 ниже порога 30."],
+  "decision": "подходит",
+  "reasons": [
+    "Оценка 52.27 достигает порога 30; формат совместим."
+  ],
   "profile_todos": []
 }

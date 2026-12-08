@@ -38,22 +38,30 @@
     {
       "id": "typescript",
       "weight": 4,
-      "aliases": ["TypeScript"]
+      "aliases": [
+        "TypeScript"
+      ]
     },
     {
       "id": "react",
       "weight": 4,
-      "aliases": ["Redux"]
+      "aliases": [
+        "Redux"
+      ]
     },
     {
       "id": "angular",
       "weight": 3,
-      "aliases": ["Angular"]
+      "aliases": [
+        "Angular"
+      ]
     },
     {
       "id": "git",
       "weight": 2,
-      "aliases": ["Git"]
+      "aliases": [
+        "Git"
+      ]
     }
   ],
   "unconfirmed_skills": [],
@@ -73,6 +81,8 @@
     ]
   },
   "decision": "подходит",
-  "reasons": ["Оценка 70.17 достигает порога 30; формат совместим."],
+  "reasons": [
+    "Оценка 70.17 достигает порога 30; формат совместим."
+  ],
   "profile_todos": []
 }

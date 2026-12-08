@@ -38,32 +38,47 @@
     {
       "id": "layout",
       "weight": 6,
-      "aliases": ["HTML", "CSS"]
+      "aliases": [
+        "HTML",
+        "CSS"
+      ]
     },
     {
       "id": "javascript",
       "weight": 5,
-      "aliases": ["JavaScript", "JS"]
+      "aliases": [
+        "JavaScript",
+        "JS"
+      ]
     },
     {
       "id": "node",
       "weight": 3,
-      "aliases": ["Node.js"]
+      "aliases": [
+        "Node.js"
+      ]
     },
     {
       "id": "php",
       "weight": 3,
-      "aliases": ["PHP"]
+      "aliases": [
+        "PHP"
+      ]
     },
     {
       "id": "cms",
       "weight": 4,
-      "aliases": ["CMS"]
+      "aliases": [
+        "CMS"
+      ]
     },
     {
       "id": "api",
       "weight": 3,
-      "aliases": ["API", "интеграции"]
+      "aliases": [
+        "API",
+        "интеграции"
+      ]
     }
   ],
   "unconfirmed_skills": [],
@@ -82,6 +97,8 @@
     ]
   },
   "decision": "подходит",
-  "reasons": ["Оценка 78.57 достигает порога 30; формат совместим."],
+  "reasons": [
+    "Оценка 78.57 достигает порога 30; формат совместим."
+  ],
   "profile_todos": []
 }

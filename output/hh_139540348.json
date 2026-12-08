@@ -41,27 +41,43 @@
     {
       "id": "layout",
       "weight": 6,
-      "aliases": ["вёрстка", "HTML", "CSS", "SCSS"]
+      "aliases": [
+        "вёрстка",
+        "HTML",
+        "CSS",
+        "SCSS"
+      ]
     },
     {
       "id": "javascript",
       "weight": 5,
-      "aliases": ["JavaScript", "JS"]
+      "aliases": [
+        "JavaScript",
+        "JS"
+      ]
     },
     {
       "id": "typescript",
       "weight": 4,
-      "aliases": ["TypeScript"]
+      "aliases": [
+        "TypeScript"
+      ]
     },
     {
       "id": "react",
       "weight": 4,
-      "aliases": ["React", "Redux"]
+      "aliases": [
+        "React",
+        "Redux"
+      ]
     },
     {
       "id": "git",
       "weight": 2,
-      "aliases": ["Git", "GitHub"]
+      "aliases": [
+        "Git",
+        "GitHub"
+      ]
     }
   ],
   "unconfirmed_skills": [],
@@ -74,9 +90,14 @@
   "work_policy": {
     "compatible": true,
     "reason": "Удалённый формат доступен.",
-    "evidence": ["Удалённо", "Формат работы: Удалённо"]
+    "evidence": [
+      "Удалённо",
+      "Формат работы: Удалённо"
+    ]
   },
   "decision": "подходит",
-  "reasons": ["Оценка 82.59 достигает порога 30; формат совместим."],
+  "reasons": [
+    "Оценка 82.59 достигает порога 30; формат совместим."
+  ],
   "profile_todos": []
 }

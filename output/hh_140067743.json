@@ -38,7 +38,10 @@
     {
       "id": "support",
       "weight": 3,
-      "aliases": ["technical support", "support"]
+      "aliases": [
+        "technical support",
+        "support"
+      ]
     }
   ],
   "unconfirmed_skills": [],
@@ -51,9 +54,14 @@
   "work_policy": {
     "compatible": true,
     "reason": "Удалённый формат доступен.",
-    "evidence": ["удалённо", "Формат: удалённо"]
+    "evidence": [
+      "удалённо",
+      "Формат: удалённо"
+    ]
   },
-  "decision": "ниже порога",
-  "reasons": ["Оценка 46.14 ниже порога 30."],
+  "decision": "подходит",
+  "reasons": [
+    "Оценка 46.14 достигает порога 30; формат совместим."
+  ],
   "profile_todos": []
 }

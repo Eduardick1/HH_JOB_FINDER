@@ -38,12 +38,18 @@
     {
       "id": "layout",
       "weight": 6,
-      "aliases": ["HTML5", "CSS", "CSS3"]
+      "aliases": [
+        "HTML5",
+        "CSS",
+        "CSS3"
+      ]
     },
     {
       "id": "javascript",
       "weight": 5,
-      "aliases": ["JavaScript"]
+      "aliases": [
+        "JavaScript"
+      ]
     }
   ],
   "unconfirmed_skills": [],
@@ -61,7 +67,9 @@
       "Формат работы: На месте работодателя, удалённо или гибрид"
     ]
   },
-  "decision": "ниже порога",
-  "reasons": ["Оценка 57.68 ниже порога 30."],
+  "decision": "подходит",
+  "reasons": [
+    "Оценка 57.68 достигает порога 30; формат совместим."
+  ],
   "profile_todos": []
 }

@@ -38,42 +38,66 @@
     {
       "id": "layout",
       "weight": 6,
-      "aliases": ["вёрстка", "HTML", "CSS", "SCSS"]
+      "aliases": [
+        "вёрстка",
+        "HTML",
+        "CSS",
+        "SCSS"
+      ]
     },
     {
       "id": "javascript",
       "weight": 5,
-      "aliases": ["JavaScript", "JS"]
+      "aliases": [
+        "JavaScript",
+        "JS"
+      ]
     },
     {
       "id": "typescript",
       "weight": 4,
-      "aliases": ["TypeScript"]
+      "aliases": [
+        "TypeScript"
+      ]
     },
     {
       "id": "react",
       "weight": 4,
-      "aliases": ["React", "Redux"]
+      "aliases": [
+        "React",
+        "Redux"
+      ]
     },
     {
       "id": "vue",
       "weight": 3,
-      "aliases": ["Vue"]
+      "aliases": [
+        "Vue"
+      ]
     },
     {
       "id": "angular",
       "weight": 3,
-      "aliases": ["Angular"]
+      "aliases": [
+        "Angular"
+      ]
     },
     {
       "id": "git",
       "weight": 2,
-      "aliases": ["Git", "GitHub", "GitLab"]
+      "aliases": [
+        "Git",
+        "GitHub",
+        "GitLab"
+      ]
     },
     {
       "id": "testing",
       "weight": 2,
-      "aliases": ["testing", "кроссбраузерность"]
+      "aliases": [
+        "testing",
+        "кроссбраузерность"
+      ]
     }
   ],
   "unconfirmed_skills": [],

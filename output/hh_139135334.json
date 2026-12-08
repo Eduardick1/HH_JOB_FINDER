@@ -38,22 +38,31 @@
     {
       "id": "layout",
       "weight": 6,
-      "aliases": ["CSS", "SCSS"]
+      "aliases": [
+        "CSS",
+        "SCSS"
+      ]
     },
     {
       "id": "typescript",
       "weight": 4,
-      "aliases": ["TypeScript"]
+      "aliases": [
+        "TypeScript"
+      ]
     },
     {
       "id": "vue",
       "weight": 3,
-      "aliases": ["Vue"]
+      "aliases": [
+        "Vue"
+      ]
     },
     {
       "id": "git",
       "weight": 2,
-      "aliases": ["Git"]
+      "aliases": [
+        "Git"
+      ]
     }
   ],
   "unconfirmed_skills": [],
@@ -73,6 +82,8 @@
     ]
   },
   "decision": "подходит",
-  "reasons": ["Оценка 73.28 достигает порога 30; формат совместим."],
+  "reasons": [
+    "Оценка 73.28 достигает порога 30; формат совместим."
+  ],
   "profile_todos": []
 }

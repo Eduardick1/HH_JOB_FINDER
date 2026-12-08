@@ -19,7 +19,7 @@
   "applicant_locations": [],
   "source_count": 1,
   "must_include": [],
-  "score": 30.0,
+  "score": 60.0,
   "score_breakdown": {
     "role": 35,
     "skills": 25.0,
@@ -38,17 +38,24 @@
     {
       "id": "wordpress",
       "weight": 6,
-      "aliases": ["WordPress"]
+      "aliases": [
+        "WordPress"
+      ]
     },
     {
       "id": "elementor",
       "weight": 3,
-      "aliases": ["Elementor"]
+      "aliases": [
+        "Elementor"
+      ]
     },
     {
       "id": "layout",
       "weight": 6,
-      "aliases": ["HTML", "CSS"]
+      "aliases": [
+        "HTML",
+        "CSS"
+      ]
     }
   ],
   "unconfirmed_skills": [],

@@ -38,32 +38,50 @@
     {
       "id": "layout",
       "weight": 6,
-      "aliases": ["HTML5", "CSS", "CSS3", "SCSS", "Sass"]
+      "aliases": [
+        "HTML5",
+        "CSS",
+        "CSS3",
+        "SCSS",
+        "Sass"
+      ]
     },
     {
       "id": "javascript",
       "weight": 5,
-      "aliases": ["JS"]
+      "aliases": [
+        "JS"
+      ]
     },
     {
       "id": "typescript",
       "weight": 4,
-      "aliases": ["TypeScript"]
+      "aliases": [
+        "TypeScript"
+      ]
     },
     {
       "id": "react",
       "weight": 4,
-      "aliases": ["React", "Redux"]
+      "aliases": [
+        "React",
+        "Redux"
+      ]
     },
     {
       "id": "git",
       "weight": 2,
-      "aliases": ["Git"]
+      "aliases": [
+        "Git"
+      ]
     },
     {
       "id": "testing",
       "weight": 2,
-      "aliases": ["тестирование", "testing"]
+      "aliases": [
+        "тестирование",
+        "testing"
+      ]
     }
   ],
   "unconfirmed_skills": [],

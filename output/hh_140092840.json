@@ -1,0 +1,97 @@
+{
+  "schema_version": 2,
+  "id": "hh_140092840",
+  "first_seen": "2026-12-08",
+  "title": "Frontend Senior Developer",
+  "company": "ООО Нью Вэйв Гейминг",
+  "url": "https://hh.ru/vacancy/140092840",
+  "salary": "неизвестно",
+  "work_format": "удалённо",
+  "location": "неизвестно",
+  "country": "неизвестно",
+  "text": "# Frontend Senior Developer\n\nКомпания: ООО Нью Вэйв Гейминг\nСсылка: https://hh.ru/vacancy/140092840\nЗарплата: не указана\nФормат: удалённо\n\nМы ищем frontend-разработчика в новый игровой проект, ориентированный на рынки Скандинавии и Западной Европы. Создаём с нуля обёртку для работы с множеством игр, с современным подходом к отображению контента и геймификации.\n\nЧем предстоит заниматься:\n\nСоздавать frontend-часть проекта с нуля\nПроектировать решения вместе с продактом и дизайнером\nУчаствовать в анализе требований и техническом дизайне системы\nСоздавать и поддерживать новые компоненты\n\nМы ждём, что вы:\n\nРаботаете со стеком React (hooks), Next.js, styled-components\nЗнаете React от 2 лет и Webpack\nЗнаете Redux или MobX\nУверенно верстаете кроссбраузерно на HTML5 и CSS3 (Flexbox), умеете в styled-components\nЧитаете и пишете техническую документацию на английском\nСамостоятельны, проактивны, внимательны к деталям\n\nБудет плюсом: Node.js, TypeScript, Jest, Ava, живой GitHub\n\nУсловия:\n\nПолностью удалённая работа, full-time\nСвободный график\nДолгосрочный проект\nРабота в команде увлечённых профессионалов",
+  "warnings": [],
+  "links": [],
+  "text_extraction": {
+    "version": 1,
+    "method": "plain_text"
+  },
+  "applicant_locations": [],
+  "source_count": 1,
+  "must_include": [],
+  "score": 82.59,
+  "score_breakdown": {
+    "role": 35,
+    "skills": 32.59,
+    "work_format": 15,
+    "whitelist": 0
+  },
+  "threshold": 30,
+  "role": {
+    "id": "frontend",
+    "name": "Frontend-разработчик",
+    "tier": "primary",
+    "alias": "frontend",
+    "source": "title"
+  },
+  "matched_skills": [
+    {
+      "id": "layout",
+      "weight": 6,
+      "aliases": [
+        "HTML5",
+        "CSS3"
+      ]
+    },
+    {
+      "id": "javascript",
+      "weight": 5,
+      "aliases": [
+        "JS"
+      ]
+    },
+    {
+      "id": "typescript",
+      "weight": 4,
+      "aliases": [
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "react",
+      "weight": 4,
+      "aliases": [
+        "React",
+        "Redux"
+      ]
+    },
+    {
+      "id": "git",
+      "weight": 2,
+      "aliases": [
+        "GitHub"
+      ]
+    }
+  ],
+  "unconfirmed_skills": [],
+  "skill_weights": {
+    "matched": 21,
+    "total": 29
+  },
+  "whitelist_matches": [],
+  "blacklist_matches": [],
+  "work_policy": {
+    "compatible": true,
+    "reason": "Удалённый формат доступен.",
+    "evidence": [
+      "удалённо",
+      "Формат: удалённо",
+      "Полностью удалённая работа, full-time"
+    ]
+  },
+  "decision": "подходит",
+  "reasons": [
+    "Оценка 82.59 достигает порога 30; формат совместим."
+  ],
+  "profile_todos": []
+}

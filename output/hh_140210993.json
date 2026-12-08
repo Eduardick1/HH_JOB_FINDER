@@ -38,17 +38,25 @@
     {
       "id": "n8n",
       "weight": 5,
-      "aliases": ["n8n"]
+      "aliases": [
+        "n8n"
+      ]
     },
     {
       "id": "python",
       "weight": 6,
-      "aliases": ["Python"]
+      "aliases": [
+        "Python"
+      ]
     },
     {
       "id": "api",
       "weight": 3,
-      "aliases": ["API", "REST", "интеграции"]
+      "aliases": [
+        "API",
+        "REST",
+        "интеграции"
+      ]
     }
   ],
   "unconfirmed_skills": [],
@@ -67,6 +75,8 @@
     ]
   },
   "decision": "подходит",
-  "reasons": ["Оценка 76.25 достигает порога 30; формат совместим."],
+  "reasons": [
+    "Оценка 76.25 достигает порога 30; формат совместим."
+  ],
   "profile_todos": []
 }

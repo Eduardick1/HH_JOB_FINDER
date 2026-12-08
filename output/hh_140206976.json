@@ -38,27 +38,39 @@
     {
       "id": "layout",
       "weight": 6,
-      "aliases": ["HTML5", "CSS3", "Sass"]
+      "aliases": [
+        "HTML5",
+        "CSS3",
+        "Sass"
+      ]
     },
     {
       "id": "javascript",
       "weight": 5,
-      "aliases": ["JavaScript"]
+      "aliases": [
+        "JavaScript"
+      ]
     },
     {
       "id": "typescript",
       "weight": 4,
-      "aliases": ["TypeScript"]
+      "aliases": [
+        "TypeScript"
+      ]
     },
     {
       "id": "angular",
       "weight": 3,
-      "aliases": ["Angular"]
+      "aliases": [
+        "Angular"
+      ]
     },
     {
       "id": "git",
       "weight": 2,
-      "aliases": ["Git"]
+      "aliases": [
+        "Git"
+      ]
     }
   ],
   "unconfirmed_skills": [],
@@ -78,6 +90,8 @@
     ]
   },
   "decision": "подходит",
-  "reasons": ["Оценка 81.03 достигает порога 30; формат совместим."],
+  "reasons": [
+    "Оценка 81.03 достигает порога 30; формат совместим."
+  ],
   "profile_todos": []
 }
